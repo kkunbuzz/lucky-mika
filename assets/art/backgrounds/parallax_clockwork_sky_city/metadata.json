@@ -1,0 +1,25 @@
+{
+  "elementId": "1795965964016-a3873cdwoy6",
+  "elementName": "视差场景",
+  "sourceJobId": null,
+  "layers": [
+    {
+      "layerKey": "background",
+      "fileName": "background.png",
+      "url": "https://media.meowa.ai/public/workflows/hd_side_scrolling_map_gen/prefabs/clockwork_sky_city/v1/background.png",
+      "prompt": "Distant floating mountain peaks, faint ink-wash tower silhouettes, slender connecting sky-bridges, rolling layers of mist, and a vast pale sky."
+    },
+    {
+      "layerKey": "midground",
+      "fileName": "midground.png",
+      "url": "https://media.meowa.ai/public/workflows/hd_side_scrolling_map_gen/prefabs/clockwork_sky_city/v1/midground.png",
+      "prompt": "机关天空城场景，由悬浮木质平台、交错的齿轮机关、飘动的风帆、悬挂的铜制灯笼和连接的云间栈桥组成，画面下方保持平整通行平台。"
+    },
+    {
+      "layerKey": "foreground",
+      "fileName": "foreground.png",
+      "url": "https://media.meowa.ai/public/workflows/hd_side_scrolling_map_gen/prefabs/clockwork_sky_city/v1/foreground.png",
+      "prompt": "深色木板路面，带有青铜镶边，点缀少量铆钉、齿轮纹路和缭绕的云雾。"
+    }
+  ]
+}

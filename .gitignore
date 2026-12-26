@@ -1,0 +1,28 @@
+# Godot 4
+.godot/
+*.translation
+.tmp/
+.DS_Store
+
+# 发行产物
+build/
+dist/
+
+# 本地完整备份，不作为仓库内容
+mika_备份_T1前/
+
+# ComfyUI 模型与产物（体积大，不入库）
+v3_art_benchmark/comfy/models/
+v3_art_benchmark/comfy/in/
+v3_art_benchmark/comfy/out/
+
+# 伦敦 MV 制作工作区（独立项目，含 448MB 模型权重，不属于本游戏工程）
+mv/
+
+# 审图过程文件、生图草稿与大体积打包分发目录（不入源码库，安装包通过 GitHub Releases 发布）
+review/
+assets/art/raw/
+mika google drive/
+*.env
+.env.*
+

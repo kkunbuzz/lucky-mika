@@ -1,0 +1,25 @@
+{
+  "elementId": "1795592067461-sbt0pjys1pb",
+  "elementName": "视差场景",
+  "sourceJobId": null,
+  "layers": [
+    {
+      "layerKey": "background",
+      "fileName": "background.png",
+      "url": "https://media.meowa.ai/public/workflows/hd_side_scrolling_map_gen/prefabs/cyberpunk_rain_street/v1/background.png",
+      "prompt": "Distant layered skyscraper silhouettes, a massive glowing moon, faint aerial traffic lights, and a deep dark night sky."
+    },
+    {
+      "layerKey": "midground",
+      "fileName": "midground.png",
+      "url": "https://media.meowa.ai/public/workflows/hd_side_scrolling_map_gen/prefabs/cyberpunk_rain_street/v1/midground.png",
+      "prompt": "Cyberpunk city scene with towering skyscrapers, glowing neon signs, dense tangled pipes, hanging electrical cables, and wet reflective street surfaces."
+    },
+    {
+      "layerKey": "foreground",
+      "fileName": "foreground.png",
+      "url": "https://media.meowa.ai/public/workflows/hd_side_scrolling_map_gen/prefabs/cyberpunk_rain_street/v1/foreground.png",
+      "prompt": "深灰色柏油路面，表面湿润有积水，反射着粉色与蓝色的霓虹灯光，路面有细微裂纹和零星的金属碎片。"
+    }
+  ]
+}

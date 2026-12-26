@@ -1,0 +1,32 @@
+Anime-style full-body character illustration (立绘) of a single girl, standing, front view.
+
+Two references are given:
+- <Picture 1> supplies the POSE, framing, camera, background, art style and lighting. Copy these exactly: the relaxed standing posture with both arms hanging straight down at her sides, the light blue-and-white airy background, the soft flat-cel pastel anime rendering with clean crisp lineart, the soft even daylight, and the full-body framing from the top of the hat down to the boots with generous margin and nothing cropped.
+- <Picture 2> supplies the CHARACTER DESIGN and the LEFT/RIGHT placement of every small accessory. Copy the accessory sides from <Picture 2>: the mint-green heart hair clip sits on the VIEWER-RIGHT side of the bangs; the black headset's microphone boom comes out of the VIEWER-RIGHT cheek and reaches toward her mouth; the pink bow patch sits on the VIEWER-RIGHT side of the beanie; the pink heart patch is sewn flat on the VIEWER-RIGHT sleeve.
+
+Change only what is listed below, everything else stays as in <Picture 1>:
+
+1) LEGWEAR — replace the legwear of both legs completely:
+- Her RIGHT leg (on the VIEWER-LEFT side of this front view) wears a plain solid black thigh-high sock: smooth clean matte black surface, NO garter strap, NO band, NO ribbon, NO decoration, NO ring, nothing on the thigh.
+- Her LEFT leg (on the VIEWER-RIGHT side of this front view) is a BARE LEG: from the skirt hem down to the top of the boot the leg shows plain uncovered skin, NO sock, NO knee sock, NO striped sock, NO heart knee patch, NO leg ring, NO garter, NO band, NOTHING.
+- Delete the grey sock, the pink garter strap, the pink heart knee patch and the pink bands seen on <Picture 1>'s viewer-left leg.
+
+2) HANDS — both hands completely EMPTY and open: fingers relaxed and clearly separated, nothing in either palm, NO gun, NO firearm, NO holster, NO strap, NO weapon, NO accessory. Both arms hang straight down at her sides, symmetric, not on the hip.
+
+3) HAT — keep the mint-green knitted cat-ear beanie with its two triangular cat ears; on the VIEWER-RIGHT side of the beanie add ONE small flat pink bow patch, and along the top-right seam add ONE small pink curly ribbon. Exactly one bow and one ribbon on the hat; nothing on the other side of the hat.
+
+4) UPPER BODY — keep the oversized cream-white hoodie with the tan khaki kangaroo pocket and the black sailor collar with teal double trim; ONE pink ribbon bow at the centre of the chest; ONE flat pink heart-shaped patch sewn onto the VIEWER-RIGHT sleeve, lying flat on the fabric like an appliqué.
+
+5) NO extra decoration: no floating heart shapes in the air, no extra bows or ribbons anywhere else, no wrist bands, no stacked discs or layered bows on the sleeves, no props, no decorations on the boots, no earring at all, nothing floating in the background.
+
+Full character design of "Mika" (canon: assets/art/mika/MIKA_CANON.md v5, see also <Picture 2>):
+- Long LOW pink twin tails with mint-green gradient tips and curled ends, yellow-green hair ties; a pink braided strand along the side of the head feeding into the twin tails.
+- Green eyes, cool calm neutral expression, faint gentle smile.
+- Oversized cream-white hoodie, tan khaki kangaroo pocket, black sailor collar with teal double trim, one pink ribbon bow at the chest, one pink heart patch on the viewer-right sleeve.
+- Black pleated skirt with a single teal-green hem line.
+- Black lace-up combat boots on both feet with mint-green laces.
+
+Composition: full body from hat to boots, centred, standing straight and relaxed, generous margin, nothing cropped.
+Lighting: soft even daylight, no dark lighting.
+Constraints: ONE character only; every listed detail exactly as described, especially the fixed legwear sides and the two empty hands; correct anatomy; five fingers on each hand; nothing cropped.
+Avoid: low quality, blurry, extra fingers, deformed hands, bad anatomy, extra limbs, text, watermark, signature, cropped, dark lighting, harsh shadows, grey sock, knee sock, striped sock, heart knee patch, garter strap, leg ring, gun, weapon, earring, sunglasses on hat, floating hearts, extra bows, mirrored legwear, hand on hip.

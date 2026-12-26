@@ -1,0 +1,35 @@
+Anime-style full-body character illustration (立绘) of a single girl, standing, front view.
+
+Keep the reference image's POSE, FRAMING, BACKGROUND, STYLE and LIGHTING exactly as they are: the same relaxed standing posture with both arms hanging naturally down at her sides, the same soft pastel flat-cel anime look with clean crisp lineart, the same light blue-and-white airy plain background, the same soft even daylight, the same full-body framing from the top of the hat down to the boots with generous margin and nothing cropped.
+
+This is NOT the same character as the reference — she is "Mika", and several details on the reference are WRONG and must be corrected. Change exactly these things:
+
+1) LEGWEAR — fully replace both legs' legwear:
+- Her RIGHT leg (on the VIEWER-LEFT side in this front view) wears a plain solid black thigh-high sock: a smooth clean matte black surface, NO garter strap, NO band, NO ribbon, NO decoration, NO ring of any kind, nothing on the thigh.
+- Her LEFT leg (on the VIEWER-RIGHT side in this front view) is a BARE LEG: from the skirt hem down to the top of the boot the leg shows plain uncovered skin, NO sock, NO knee sock, NO striped sock, NO heart-shaped knee patch, NO leg ring, NO garter, NO band, NOTHING on it.
+- Delete completely the grey sock, the pink garter strap, the pink heart knee patch and the pink bands that appear on the reference's viewer-left leg.
+
+2) HEAD — correct three sides/details:
+- A mint-green teal-outlined HEART-SHAPED HAIR CLIP on the VIEWER-RIGHT side of the bangs (move it there; the reference has it on the viewer-left).
+- A BLACK over-ear headset with the microphone boom extending from the VIEWER-RIGHT cheek toward her mouth (move it to the viewer-right side).
+- NO earring at all: remove the red teardrop earring that appears on the reference.
+
+3) HAT — keep the mint-green knitted cat-ear beanie with its two triangular cat ears, and ADD: a small PINK BOW PATCH on the VIEWER-RIGHT side of the beanie, plus a small PINK CURLY RIBBON on the top-right seam of the beanie.
+
+4) UPPER BODY — keep the oversized cream-white hoodie with the tan khaki kangaroo pocket and the black sailor collar with double teal trim; ADD a PINK RIBBON BOW at the chest, and a PINK HEART-SHAPED PATCH on the VIEWER-RIGHT sleeve.
+
+5) HANDS — both hands are completely EMPTY and open: fingers relaxed and clearly separated, nothing held in either palm, NO gun, NO firearm, NO holster, NO strap, NO weapon, NO accessory of any kind. Both arms hang straight down at her sides, symmetric, not on the hip.
+
+Character "Mika" full design (canon: assets/art/mika/MIKA_CANON.md v5):
+- Long LOW pink twin tails with mint-green gradient tips and curled ends, yellow-green hair ties; a pink braided strand along the side of the head feeding into the twin tails.
+- Green eyes, cool calm neutral expression, gentle slight smile.
+- Oversized cream-white hoodie, tan khaki kangaroo pocket, black sailor collar with teal double trim, pink ribbon bow at chest, pink heart patch on the viewer-right sleeve.
+- Black pleated skirt with one teal-green hem line.
+- Black lace-up combat boots on both feet with mint-green laces.
+
+Style: soft pastel color palette, flat cel shading, clean crisp lineart, high-quality detailed anime illustration, bright and airy.
+Background: simple light blue and white plain background.
+Composition: full body from hat to boots, centered, standing straight and relaxed, generous margin so nothing is cut off.
+Lighting: soft even daylight, no dark lighting.
+Constraints: ONE character only; every listed design detail exactly as described, especially the fixed legwear sides and the two empty hands; correct anatomy; five fingers on each hand; nothing cropped.
+Avoid: low quality, blurry, extra fingers, deformed hands, bad anatomy, extra limbs, text, watermark, signature, cropped, dark lighting, harsh shadows, grey sock, knee sock, striped sock, heart knee patch, garter strap, leg ring, gun, weapon, earring, sunglasses on hat, mirrored legwear, hand on hip.

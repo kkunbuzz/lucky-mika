@@ -1,0 +1,25 @@
+{
+  "elementId": "1795966485447-w0wj9v45a2",
+  "elementName": "视差场景",
+  "sourceJobId": null,
+  "layers": [
+    {
+      "layerKey": "background",
+      "fileName": "background.png",
+      "url": "https://media.meowa.ai/public/workflows/hd_side_scrolling_map_gen/prefabs/crystal_magic_cave/v1/background.png",
+      "prompt": "Layered dark cavern walls, distant jagged rock formations, scattered glowing crystal clusters, deep shadowy crevices, and a faint blue-purple hazy atmosphere."
+    },
+    {
+      "layerKey": "midground",
+      "fileName": "midground.png",
+      "url": "https://media.meowa.ai/public/workflows/hd_side_scrolling_map_gen/prefabs/crystal_magic_cave/v1/midground.png",
+      "prompt": "魔窟洞穴场景，分布着发光紫色水晶簇、黑色岩柱、成簇的荧光蘑菇、破碎的石碑和缠绕的暗色藤蔓，画面下方保持平整的洞穴地面。"
+    },
+    {
+      "layerKey": "foreground",
+      "fileName": "foreground.png",
+      "url": "https://media.meowa.ai/public/workflows/hd_side_scrolling_map_gen/prefabs/crystal_magic_cave/v1/foreground.png",
+      "prompt": "深灰色岩石路面，布满细小裂纹，散落着少量紫色晶体碎片和斑驳苔藓。"
+    }
+  ]
+}

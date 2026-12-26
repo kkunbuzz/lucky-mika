@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="LuckyMoveData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/move_data.gd" id="1_move"]
+
+[resource]
+script = ExtResource("1_move")
+id = "mika_attack_3"
+anim = "attack"
+startup = 0.12
+active = 0.1
+recovery = 0.28
+damage_scale = 1.6
+knockback = 95.0
+hitstop_tier = 2
+luck_bonus = 0.0
+reach = 136.0
+launch = 560.0
+slam = 0.0
+aerial = false
+hits = 1
+advance = 0.0
+assist_step = 24.0
+hop = 0.0

@@ -1,0 +1,49 @@
+{
+  "spec_name": "mika_chibi_locked",
+  "output": "assets\\art\\character\\runs\\mika_chibi_seed20261126.png",
+  "seed": 20261126,
+  "base": {
+    "unet": "anima-aesthetic-v1.1.safetensors",
+    "unet_weight_dtype": "default",
+    "clip": "qwen_3_06b_base.safetensors",
+    "clip_type": "stable_diffusion",
+    "clip_device": "default",
+    "vae": "qwen_image_vae.safetensors"
+  },
+  "lora": {
+    "enabled": false,
+    "name": "Deepseek [chibi] musume(ds)-Anima.safetensors",
+    "strength_model": 0.5,
+    "comment": "DeepSeek 鲸鱼娘 LoRA 是角色 LoRA，不是纯风格 LoRA。默认关掉。要借它的 chibi 画风就开 0.3~0.5，但负面词必须保留 fish tail / maid / blue hair / blue eyes 来压住鲸鱼娘。"
+  },
+  "lllite": {
+    "enabled": false,
+    "patch": "anima-lllite-depth-1.safetensors",
+    "image": "mika_chibi_ref.jpg",
+    "strength": 1.0,
+    "start_percent": 0.0,
+    "end_percent": 1.0,
+    "comment": "锁构图用。depth-1 需要深度图（要 Depth Anything 3 插件）；lineart-1 要线稿图；pose-1 要姿势图。直接喂普通立绘不会生效。"
+  },
+  "sampler": {
+    "sampler_name": "er_sde",
+    "scheduler": "simple",
+    "steps": 30,
+    "cfg": 4.0,
+    "denoise": 1.0,
+    "seed": 20261126,
+    "comment": "Anima 官方推荐：er_sde = 线条锐利 / 平涂 / 中性；30~50 步；CFG 4~5。seed 固定即可复现同一张。"
+  },
+  "latent": {
+    "width": 768,
+    "height": 1152,
+    "batch_size": 1,
+    "comment": "Anima 建议 512 平方到 1536 平方。全身立绘用 2:3。4GB 显存从 768x1152 起步，想更清晰可以到 832x1216。"
+  },
+  "prompt": {
+    "positive": "masterpiece, best quality, safe, 1girl, solo, chibi, full body, standing, front view, looking at viewer, short pink hair, teal gradient hair tips, long twintails, pink braid, heart hairclip, green eyes, teal knit beanie with cat ears on top, headset with microphone, red teardrop earring, oversized cream white hoodie jacket, black sailor collar with teal trim, black pleated skirt, black thighhighs, grey knee socks, pink garter, bandage on knee, black lace-up combat boots with teal laces, pastel color, simple background, light blue background",
+    "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration, text, watermark, signature, extra fingers, deformed hands, bad anatomy, extra limbs, cropped, dark, multiple girls, fish tail, maid, blue hair, blue eyes",
+    "comment": "负面里的 fish tail / maid / blue hair / blue eyes 是专门用来把 DeepSeek 鲸鱼娘压掉的——它是角色 LoRA，开着也压不住。"
+  },
+  "comfy_prompt_id": "bc3c739a-e0fe-4936-ab03-fc84daa1f9c3"
+}

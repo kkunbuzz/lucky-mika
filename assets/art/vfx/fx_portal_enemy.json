@@ -1,0 +1,23 @@
+{
+  "texture": "fx_portal_enemy.png",
+  "cell_w": 160,
+  "cell_h": 112,
+  "frames": 16,
+  "fps": 30,
+  "loop": false,
+  "anchor": {
+    "x": 80.0,
+    "y": 74.0
+  },
+  "columns": 8,
+  "z_band": "summon_portal",
+  "variant": "enemy",
+  "alpha_binary": true,
+  "palette_locked": "assets/art/palette/palette.soft.lock.json",
+  "source": "project:tools/build_brawler_vfx.py (Route-A soft-vector brawler VFX)",
+  "source_license": "project",
+  "content_frames": [
+    0,
+    14
+  ]
+}

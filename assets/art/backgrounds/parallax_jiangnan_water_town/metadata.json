@@ -1,0 +1,25 @@
+{
+  "elementId": "1795966595194-00illy7yik7fl",
+  "elementName": "视差场景",
+  "sourceJobId": null,
+  "layers": [
+    {
+      "layerKey": "background",
+      "fileName": "background.png",
+      "url": "https://media.meowa.ai/public/workflows/hd_side_scrolling_map_gen/prefabs/jiangnan_water_town/v1/background.png",
+      "prompt": "Soft distant water surface, layered pale cyan mountain silhouettes, low-profile traditional rooflines, scattered light clouds, and a bright clear sky."
+    },
+    {
+      "layerKey": "midground",
+      "fileName": "midground.png",
+      "url": "https://media.meowa.ai/public/workflows/hd_side_scrolling_map_gen/prefabs/jiangnan_water_town/v1/midground.png",
+      "prompt": "江南水乡场景，错落的白墙黑瓦民居、一座石拱桥、垂下的柳枝、停靠在岸边的木船和延伸的石阶，画面下方保持平整的石板岸路。"
+    },
+    {
+      "layerKey": "foreground",
+      "fileName": "foreground.png",
+      "url": "https://media.meowa.ai/public/workflows/hd_side_scrolling_map_gen/prefabs/jiangnan_water_town/v1/foreground.png",
+      "prompt": "浅灰色青石板路面，点缀少量枯黄落叶、几处水渍和零星低矮小草。"
+    }
+  ]
+}

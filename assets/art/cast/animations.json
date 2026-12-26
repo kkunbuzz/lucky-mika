@@ -1,0 +1,79 @@
+{
+  "frame_size": 160,
+  "cell_sizes": {
+    "mika": 160,
+    "shark": 160,
+    "dog": 160,
+    "cat": 160,
+    "enemy_worker": 160,
+    "enemy_gunner": 160,
+    "enemy_guard": 160,
+    "enemy_scout": 160,
+    "boss": 256
+  },
+  "frames": 24,
+  "style": "soft-flat-pixel",
+  "palette": "assets/art/palette/palette.soft.lock.json",
+  "reference": "assets/art/character/mika_pixel_ref_160.png",
+  "animations": {
+    "idle": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "walk": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "attack": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "hurt": [
+      14,
+      15,
+      16
+    ],
+    "down": [
+      17,
+      18,
+      19,
+      20
+    ],
+    "cast": [
+      21,
+      22,
+      23
+    ]
+  },
+  "sources": {
+    "mika": "assets/art/cast/mika_sheet.png",
+    "shark": "assets/art/cast/shark_sheet_v3.png",
+    "dog": "assets/art/cast/dog_sheet_v3.png",
+    "cat": "assets/art/cast/cat_sheet_v3.png",
+    "enemy_worker": "assets/art/cast/enemy_worker_sheet.png",
+    "enemy_gunner": "assets/art/cast/enemy_gunner_sheet.png",
+    "enemy_guard": "assets/art/cast/enemy_guard_sheet.png",
+    "enemy_scout": "assets/art/cast/enemy_scout_sheet.png",
+    "boss": "assets/art/cast/boss_sheet.png"
+  },
+  "note": "帧序契约见 docs/017 §4。当前 mika_sheet.png 由 001 定稿图派生的占位帧构成；手机端产出的矢量源放进 assets/art/soft_src/mika/ 后重跑 tools/build_soft_sheets.py 即可覆盖。",
+  "summon_layouts": {
+    "note": "cat/dog/shark use per-character action layouts, not the legacy 24-frame contract. Source of truth: enemy_action_layouts.json.",
+    "frames": 31,
+    "art_faces_right": false,
+    "layout_file": "assets/art/cast/enemy_action_layouts.json",
+    "characters": [
+      "cat",
+      "dog",
+      "shark"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "spec_name": "enemy_worker_chibi_locked",
+  "output": "assets\\art\\soft_src\\enemy_worker\\walk_5.png",
+  "seed": 20261134,
+  "base": {
+    "unet": "anima-aesthetic-v1.1.safetensors",
+    "unet_weight_dtype": "default",
+    "clip": "qwen_3_06b_base.safetensors",
+    "clip_type": "stable_diffusion",
+    "clip_device": "default",
+    "vae": "qwen_image_vae.safetensors"
+  },
+  "lora": {
+    "enabled": false,
+    "name": "",
+    "strength_model": 0.5
+  },
+  "lllite": {
+    "enabled": false,
+    "patch": "",
+    "image": "",
+    "strength": 1,
+    "start_percent": 0,
+    "end_percent": 1
+  },
+  "sampler": {
+    "sampler_name": "er_sde",
+    "scheduler": "simple",
+    "steps": 30,
+    "cfg": 4,
+    "denoise": 1,
+    "seed": 20261134,
+    "comment": "与米卡 spec 同一组风格参数：er_sde / 30 步 / CFG 4。"
+  },
+  "latent": {
+    "width": 768,
+    "height": 768,
+    "batch_size": 1,
+    "comment": "1:1 方图，对齐 docs/018 管线落格。"
+  },
+  "prompt": {
+    "positive": "masterpiece, best quality, safe, solo, cute chibi combat robot, (chibi:1.8), big round head, short stubby body, about 2.5 heads tall, smooth domed steel-grey helmet, single wide glowing horizontal teal eye visor, thin antenna on left side of helmet, rounded boxy armored torso with panel seams, two teal accent stripes on chest, one bulky arm and one slim arm, stubby armored legs, wide flat feet, toy-like rounded shapes, pastel color, flat colors, simple background, white background, walking to the right, full body, three-quarter view facing right, passing pose, right leg swinging through under the body",
+    "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration, text, watermark, signature, deformed, cropped, dark, multiple robots, human, girl, woman, man, face, skin, hair, eyes, organic, animal, fish tail, maid, blue hair, realistic mecha, detailed machinery, wires, hydraulics, rust, dirt, ground shadow, drop shadow, gradient background, scenery"
+  },
+  "comfy_prompt_id": "b0af381c-9da0-4aaf-a71d-a38fe0830780"
+}

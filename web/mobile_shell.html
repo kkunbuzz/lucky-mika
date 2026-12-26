@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, viewport-fit=cover">
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="mobile-web-app-capable" content="yes">
+	<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+	<meta name="apple-mobile-web-app-title" content="幸运米卡">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="theme-color" content="#2C3545">
+	<title>$GODOT_PROJECT_NAME</title>
+	$GODOT_HEAD_INCLUDE
+	<style>
+		:root {
+			--paper: #F8F4E8;
+			--paper-shade: #EADFC8;
+			--ink: #2C3545;
+			--ink-deep: #173846;
+			--ink-night: #102A35;
+			--mint: #6AE1CC;
+			--mint-deep: #4AB8A6;
+			--coral: #E87A90;
+			--coral-deep: #C94F5E;
+			--thread: #B78D5F;
+			--muted: #566775;
+			--sat: env(safe-area-inset-top, 0px);
+			--sar: env(safe-area-inset-right, 0px);
+			--sab: env(safe-area-inset-bottom, 0px);
+			--sal: env(safe-area-inset-left, 0px);
+		}
+
+		* {
+			box-sizing: border-box;
+			-webkit-tap-highlight-color: transparent;
+		}
+
+		html, body {
+			width: 100%;
+			height: 100%;
+			width: 100dvw;
+			height: 100dvh;
+			margin: 0;
+			padding: 0;
+			overflow: hidden;
+			overscroll-behavior: none;
+			touch-action: none;
+			background-color: var(--ink-night);
+			color: var(--ink);
+			font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+			-webkit-user-select: none;
+			user-select: none;
+			-webkit-touch-callout: none;
+		}
+
+		#stage {
+			position: fixed;
+			inset: 0;
+			width: 100dvw;
+			height: 100dvh;
+			overflow: hidden;
+			background: var(--ink-night);
+			touch-action: none;
+		}
+
+		#canvas {
+			display: block;
+			width: 100%;
+			height: 100%;
+			touch-action: none;
+			outline: none;
+		}
+
+		/* Safe-area CSS probe for JS/GDScript inset measurement */
+		#safe-area-probe {
+			position: fixed;
+			top: var(--sat);
+			right: var(--sar);
+			bottom: var(--sab);
+			left: var(--sal);
+			pointer-events: none;
+			visibility: hidden;
+			z-index: -1;
+		}
+
+		/* C4 Journal Loading Overlay */
+		#loading-overlay {
+			position: fixed;
+			inset: 0;
+			z-index: 40;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			padding: max(20px, var(--sat)) max(20px, var(--sar)) max(20px, var(--sab)) max(20px, var(--sal));
+			background:
+				radial-gradient(circle at 22% 18%, rgba(106, 225, 204, 0.16), transparent 44%),
+				radial-gradient(circle at 80% 82%, rgba(232, 122, 144, 0.14), transparent 46%),
+				linear-gradient(160deg, #173846 0%, #102A35 100%);
+			transition: opacity 0.35s ease, visibility 0.35s ease;
+		}
+
+		#loading-overlay.hidden {
+			opacity: 0;
+			visibility: hidden;
+			pointer-events: none;
+		}
+
+		.journal-card {
+			position: relative;
+			width: min(500px, 92vw);
+			max-height: calc(100dvh - 32px - var(--sat) - var(--sab));
+			overflow-y: auto;
+			touch-action: pan-y;
+			-webkit-overflow-scrolling: touch;
+			padding: 26px 26px 22px;
+			border-radius: 22px;
+			background: var(--paper);
+			border: 3px solid var(--ink);
+			box-shadow:
+				0 18px 40px rgba(7, 18, 26, 0.45),
+				0 4px 0 rgba(16, 42, 53, 0.35);
+		}
+
+		.journal-card::before {
+			content: "";
+			position: absolute;
+			inset: 8px;
+			border-radius: 15px;
+			border: 2px dashed var(--thread);
+			pointer-events: none;
+			opacity: 0.72;
+		}
+
+		.tape {
+			position: absolute;
+			width: 84px;
+			height: 22px;
+			border-radius: 5px;
+			background: rgba(106, 225, 204, 0.82);
+			border: 1.5px solid rgba(44, 53, 69, 0.22);
+			box-shadow: 0 2px 6px rgba(16, 42, 53, 0.16);
+			pointer-events: none;
+		}
+
+		.tape-left {
+			top: -10px;
+			left: -10px;
+			transform: rotate(-11deg);
+		}
+
+		.tape-right {
+			top: -9px;
+			right: -10px;
+			width: 74px;
+			background: rgba(232, 122, 144, 0.76);
+			transform: rotate(9deg);
+		}
+
+		.card-kicker {
+			display: inline-block;
+			padding: 3px 10px;
+			border-radius: 999px;
+			background: var(--coral);
+			color: #FFFDF8;
+			font-size: 12px;
+			font-weight: 700;
+			letter-spacing: 0.08em;
+			margin-bottom: 10px;
+		}
+
+		.card-title {
+			margin: 0;
+			font-size: clamp(24px, 5vw, 30px);
+			font-weight: 800;
+			color: var(--ink);
+			letter-spacing: 0.04em;
+			line-height: 1.2;
+		}
+
+		.card-sub {
+			margin: 6px 0 18px;
+			font-size: 14px;
+			color: var(--muted);
+		}
+
+		.progress-track {
+			position: relative;
+			width: 100%;
+			height: 16px;
+			border-radius: 999px;
+			background: var(--paper-shade);
+			border: 2px solid var(--ink);
+			overflow: hidden;
+		}
+
+		.progress-fill {
+			width: 0%;
+			height: 100%;
+			border-radius: 999px;
+			background: linear-gradient(90deg, var(--mint) 0%, #8CEBD9 55%, var(--mint-deep) 100%);
+			transition: width 0.16s ease-out;
+		}
+
+		.progress-fill.indeterminate {
+			width: 36% !important;
+			animation: indeterminate-slide 1.15s ease-in-out infinite;
+		}
+
+		@keyframes indeterminate-slide {
+			0% { transform: translateX(-110%); }
+			100% { transform: translateX(310%); }
+		}
+
+		.progress-meta {
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			gap: 10px;
+			margin-top: 10px;
+			font-size: 13px;
+			color: var(--ink);
+			font-weight: 600;
+		}
+
+		.progress-bytes {
+			color: var(--muted);
+			font-variant-numeric: tabular-nums;
+			font-weight: 500;
+		}
+
+		.card-tip {
+			margin: 12px 0 0;
+			padding-top: 10px;
+			border-top: 1px dashed rgba(183, 141, 95, 0.55);
+			font-size: 12px;
+			color: var(--muted);
+			line-height: 1.5;
+		}
+
+		.copyright-box {
+			margin-top: 14px;
+			padding: 11px 12px 10px 14px;
+			border-radius: 12px;
+			background: rgba(234, 223, 200, 0.56);
+			border: 1.5px solid rgba(44, 53, 69, 0.24);
+			color: var(--ink);
+			font-size: 12.5px;
+			line-height: 1.65;
+			text-align: left;
+		}
+
+		.copyright-heading {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			gap: 8px;
+			margin: 0 0 7px;
+			padding-bottom: 6px;
+			border-bottom: 1px dashed rgba(183, 141, 95, 0.48);
+			font-size: 12px;
+			font-weight: 800;
+			color: var(--ink-deep);
+			letter-spacing: 0.06em;
+		}
+
+		.copyright-heading-main {
+			display: inline-flex;
+			align-items: center;
+			gap: 6px;
+		}
+
+		.copyright-heading-main::before {
+			content: "";
+			display: inline-block;
+			width: 4px;
+			height: 13px;
+			border-radius: 2px;
+			background: var(--coral);
+		}
+
+		.copyright-scroll-hint {
+			font-size: 10.5px;
+			font-weight: 600;
+			color: var(--muted);
+			letter-spacing: 0.02em;
+		}
+
+		.copyright-scroll {
+			max-height: 108px;
+			overflow-y: scroll;
+			padding-right: 8px;
+			touch-action: pan-y;
+			-webkit-overflow-scrolling: touch;
+			scrollbar-width: thin;
+			scrollbar-color: rgba(44, 53, 69, 0.42) rgba(183, 141, 95, 0.2);
+		}
+
+		.copyright-scroll::-webkit-scrollbar {
+			width: 6px;
+		}
+
+		.copyright-scroll::-webkit-scrollbar-track {
+			background: rgba(183, 141, 95, 0.2);
+			border-radius: 999px;
+		}
+
+		.copyright-scroll::-webkit-scrollbar-thumb {
+			background: rgba(44, 53, 69, 0.42);
+			border-radius: 999px;
+		}
+
+		.copyright-scroll::-webkit-scrollbar-thumb:hover {
+			background: rgba(44, 53, 69, 0.62);
+		}
+
+		.copyright-scroll p {
+			margin: 0 0 6px;
+		}
+
+		.copyright-scroll p:last-child {
+			margin-bottom: 0;
+		}
+
+		.copyright-en {
+			margin-top: 6px;
+			padding-top: 6px;
+			border-top: 1px dashed rgba(183, 141, 95, 0.48);
+			font-size: 11px;
+			line-height: 1.5;
+			color: var(--muted);
+		}
+
+		.enter-wrap {
+			display: none;
+			margin-top: 14px;
+			text-align: center;
+		}
+
+		.enter-wrap.visible {
+			display: block;
+		}
+
+		.btn-enter {
+			appearance: none;
+			display: inline-flex;
+			align-items: center;
+			justify-content: center;
+			width: 100%;
+			padding: 11px 22px;
+			border-radius: 999px;
+			border: 2.5px solid var(--ink);
+			background: linear-gradient(180deg, #7CEAD6 0%, var(--mint) 100%);
+			color: var(--ink);
+			font-size: 15px;
+			font-weight: 800;
+			letter-spacing: 0.06em;
+			box-shadow: 0 3px 0 var(--ink);
+			cursor: pointer;
+			transition: transform 0.1s ease, box-shadow 0.1s ease, filter 0.12s ease;
+		}
+
+		.btn-enter:hover {
+			filter: brightness(1.03);
+		}
+
+		.btn-enter:active {
+			transform: translateY(2px);
+			box-shadow: 0 1px 0 var(--ink);
+		}
+
+		.error-box {
+			display: none;
+			margin-top: 14px;
+			padding: 12px 14px;
+			border-radius: 12px;
+			background: rgba(232, 122, 144, 0.14);
+			border: 2px solid var(--coral-deep);
+			color: var(--ink);
+			font-size: 13px;
+			line-height: 1.55;
+		}
+
+		.error-box.visible {
+			display: block;
+		}
+
+		.error-title {
+			font-weight: 800;
+			color: var(--coral-deep);
+			margin-bottom: 4px;
+		}
+
+		.error-detail {
+			margin: 6px 0 0;
+			font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+			font-size: 11px;
+			color: var(--muted);
+			word-break: break-word;
+			white-space: pre-wrap;
+		}
+
+		.btn-retry {
+			margin-top: 12px;
+			display: inline-flex;
+			align-items: center;
+			justify-content: center;
+			padding: 8px 18px;
+			border-radius: 999px;
+			border: 2px solid var(--ink);
+			background: var(--mint);
+			color: var(--ink);
+			font-size: 13px;
+			font-weight: 700;
+			cursor: pointer;
+		}
+
+		/* Portrait Rotate-Phone Tip Banner (non-blocking & dismissible) */
+		#rotate-banner {
+			position: fixed;
+			top: calc(10px + var(--sat));
+			left: 50%;
+			transform: translateX(-50%);
+			z-index: 30;
+			display: none;
+			align-items: center;
+			gap: 10px;
+			max-width: calc(100vw - 24px);
+			padding: 8px 12px 8px 14px;
+			border-radius: 999px;
+			background: rgba(248, 244, 232, 0.94);
+			border: 2px solid var(--ink);
+			box-shadow: 0 6px 16px rgba(16, 42, 53, 0.32);
+			color: var(--ink);
+			font-size: 13px;
+			font-weight: 700;
+			white-space: nowrap;
+		}
+
+		#rotate-banner.visible {
+			display: inline-flex;
+		}
+
+		.rotate-dismiss {
+			appearance: none;
+			border: 1.5px solid var(--ink);
+			background: var(--paper-shade);
+			color: var(--ink);
+			border-radius: 999px;
+			padding: 2px 9px;
+			font-size: 12px;
+			font-weight: 700;
+			cursor: pointer;
+		}
+
+		/* Subtle Top-Right Web Utility Pills (Audio Unlock + Fullscreen) */
+		#web-toolbar {
+			position: fixed;
+			top: calc(10px + var(--sat));
+			right: calc(10px + var(--sar));
+			z-index: 25;
+			display: flex;
+			align-items: center;
+			gap: 8px;
+			pointer-events: none;
+		}
+
+		.web-pill {
+			pointer-events: auto;
+			appearance: none;
+			display: none;
+			align-items: center;
+			gap: 5px;
+			padding: 6px 12px;
+			border-radius: 999px;
+			border: 2px solid var(--ink);
+			background: rgba(248, 244, 232, 0.9);
+			color: var(--ink);
+			font-size: 12px;
+			font-weight: 700;
+			box-shadow: 0 4px 12px rgba(16, 42, 53, 0.25);
+			cursor: pointer;
+			backdrop-filter: blur(4px);
+			-webkit-backdrop-filter: blur(4px);
+		}
+
+		.web-pill.visible {
+			display: inline-flex;
+		}
+
+		.web-pill-mint {
+			background: rgba(106, 225, 204, 0.92);
+		}
+
+		.web-pill:active {
+			transform: scale(0.95);
+		}
+	</style>
+</head>
+<body>
+	<div id="safe-area-probe" aria-hidden="true"></div>
+
+	<div id="stage">
+		<canvas id="canvas">
+			当前浏览器不支持 HTML5 Canvas，请使用 Safari 或 Chrome 打开。
+		</canvas>
+	</div>
+	<noscript>
+		<div style="position:fixed;inset:0;z-index:99;display:flex;align-items:center;justify-content:center;background:#102A35;color:#F8F4E8;font-size:16px;padding:24px;text-align:center;">
+			请开启浏览器 JavaScript 以游玩《幸运米卡》。
+		</div>
+	</noscript>
+
+	<div id="rotate-banner" role="status" aria-live="polite">
+		<span>横屏旋转手机，战斗视野与触控手感更佳</span>
+		<button id="rotate-dismiss-btn" class="rotate-dismiss" type="button">知道了</button>
+	</div>
+
+	<div id="web-toolbar">
+		<button id="audio-unlock-btn" class="web-pill web-pill-mint" type="button">点按解锁声音</button>
+		<button id="fullscreen-btn" class="web-pill" type="button" aria-label="切换全屏">全屏</button>
+	</div>
+
+	<div id="loading-overlay">
+		<div class="journal-card">
+			<div class="tape tape-left" aria-hidden="true"></div>
+			<div class="tape tape-right" aria-hidden="true"></div>
+			<span class="card-kicker">LUCKY MIKA · WEB MOBILE</span>
+			<h1 class="card-title">幸运米卡</h1>
+			<p class="card-sub">2079 · 冒险手帐正在展开</p>
+
+			<div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-track">
+				<div class="progress-fill indeterminate" id="progress-fill"></div>
+			</div>
+			<div class="progress-meta">
+				<span id="status-text">正在加载游戏引擎…</span>
+				<span class="progress-bytes" id="progress-bytes">准备中</span>
+			</div>
+
+			<div class="error-box" id="error-box" role="alert">
+				<div class="error-title" id="error-title">无法启动游戏</div>
+				<div id="error-message"></div>
+				<pre class="error-detail" id="error-detail"></pre>
+				<button class="btn-retry" id="retry-btn" type="button">重新加载</button>
+			</div>
+
+			<section class="copyright-box" aria-label="版权声明">
+				<h2 class="copyright-heading">
+					<span class="copyright-heading-main">版权声明 · COPYRIGHT NOTICE</span>
+					<span class="copyright-scroll-hint">可上下滑动阅读</span>
+				</h2>
+				<div class="copyright-scroll" tabindex="0">
+					<p>本游戏《幸运米卡》为基于角色 <strong>Mika</strong> 形象创作的非官方、非商业性质同人二次创作作品，且完全开源，仅用于个人爱好交流与作品展示。</p>
+					<p>角色 <strong>Mika</strong> 及其相关形象的著作权与所有权均归属 <strong>University of Washington（华盛顿大学）Sikai Beyond 社团</strong> 所有。本作品不代表该社团的官方立场。</p>
+					<p class="copyright-en">Unofficial, non-commercial fan-made game. The character “Mika” and all associated rights belong to Sikai Beyond at the University of Washington.</p>
+				</div>
+			</section>
+
+			<div class="enter-wrap" id="enter-wrap">
+				<button class="btn-enter" id="enter-game-btn" type="button">我已知晓 · 进入游戏</button>
+			</div>
+
+			<p class="card-tip">提示：首次加载后浏览器会缓存资源；横屏游玩体验最佳，点击进入即可解锁声音。</p>
+		</div>
+	</div>
+
+	<script>
+		(function () {
+			"use strict";
+
+			// Track every AudioContext Godot creates so the first touch/tap on iOS Safari
+			// or Android Chrome reliably unlocks game audio without extra modal friction.
+			var trackedAudioContexts = [];
+			var audioUnlocked = false;
+			var NativeAudioContext = window.AudioContext || window.webkitAudioContext;
+			if (NativeAudioContext) {
+				var WrappedAudioContext = function () {
+					var ctx = (typeof Reflect !== "undefined" && Reflect.construct)
+						? Reflect.construct(NativeAudioContext, arguments)
+						: new NativeAudioContext();
+					trackedAudioContexts.push(ctx);
+					if (ctx.state === "running") {
+						audioUnlocked = true;
+					}
+					return ctx;
+				};
+				WrappedAudioContext.prototype = NativeAudioContext.prototype;
+				try {
+					Object.setPrototypeOf(WrappedAudioContext, NativeAudioContext);
+				} catch (_e) {}
+				if (window.AudioContext) {
+					window.AudioContext = WrappedAudioContext;
+				}
+				if (window.webkitAudioContext) {
+					window.webkitAudioContext = WrappedAudioContext;
+				}
+			}
+
+			var bootState = {
+				ready: false,
+				progress: 0,
+				error: null,
+				webgl2: false
+			};
+
+			var probeEl = document.getElementById("safe-area-probe");
+			var rotateBannerEl = document.getElementById("rotate-banner");
+			var rotateDismissBtn = document.getElementById("rotate-dismiss-btn");
+			var audioUnlockBtn = document.getElementById("audio-unlock-btn");
+			var fullscreenBtn = document.getElementById("fullscreen-btn");
+			var rotateDismissed = false;
+
+			function readSafeAreaInsets() {
+				if (!probeEl) {
+					return { top: 0, right: 0, bottom: 0, left: 0 };
+				}
+				var rect = probeEl.getBoundingClientRect();
+				var vw = window.innerWidth || document.documentElement.clientWidth || 0;
+				var vh = window.innerHeight || document.documentElement.clientHeight || 0;
+				return {
+					top: Math.max(0, Math.round(rect.top)),
+					right: Math.max(0, Math.round(vw - rect.right)),
+					bottom: Math.max(0, Math.round(vh - rect.bottom)),
+					left: Math.max(0, Math.round(rect.left))
+				};
+			}
+
+			function isTouchForced() {
+				try {
+					var params = new URLSearchParams(window.location.search);
+					var val = params.get("touch");
+					return val === "1" || val === "true" || val === "on";
+				} catch (_e) {
+					return false;
+				}
+			}
+
+			function isMobileBrowser() {
+				var ua = navigator.userAgent || "";
+				var mobileUa = /Android|iPhone|iPad|iPod|Mobile/i.test(ua);
+				var coarse = !!(window.matchMedia && window.matchMedia("(pointer: coarse)").matches);
+				return mobileUa || coarse || (navigator.maxTouchPoints > 1 && window.innerWidth <= 1366);
+			}
+
+			function isPortrait() {
+				return window.innerHeight > window.innerWidth;
+			}
+
+			function canFullscreen() {
+				var el = document.documentElement;
+				return !!(
+					(document.fullscreenEnabled || document.webkitFullscreenEnabled) &&
+					(el.requestFullscreen || el.webkitRequestFullscreen)
+				);
+			}
+
+			function isFullscreen() {
+				return !!(document.fullscreenElement || document.webkitFullscreenElement);
+			}
+
+			function updateFullscreenLabel() {
+				if (!fullscreenBtn) return;
+				if (!canFullscreen()) {
+					fullscreenBtn.classList.remove("visible");
+					return;
+				}
+				if (bootState.ready) {
+					fullscreenBtn.classList.add("visible");
+				}
+				fullscreenBtn.textContent = isFullscreen() ? "退出全屏" : "全屏";
+			}
+
+			function toggleFullscreen() {
+				if (!canFullscreen()) {
+					return Promise.resolve(false);
+				}
+				try {
+					if (isFullscreen()) {
+						var exitFn = document.exitFullscreen || document.webkitExitFullscreen;
+						if (exitFn) {
+							return Promise.resolve(exitFn.call(document)).then(function () {
+								updateFullscreenLabel();
+								return false;
+							}).catch(function () { return isFullscreen(); });
+						}
+					} else {
+						var el = document.documentElement;
+						var reqFn = el.requestFullscreen || el.webkitRequestFullscreen;
+						if (reqFn) {
+							return Promise.resolve(reqFn.call(el)).then(function () {
+								updateFullscreenLabel();
+								return true;
+							}).catch(function () { return isFullscreen(); });
+						}
+					}
+				} catch (_e) {}
+				return Promise.resolve(false);
+			}
+
+			function hasSuspendedAudio() {
+				for (var i = 0; i < trackedAudioContexts.length; i++) {
+					if (trackedAudioContexts[i] && trackedAudioContexts[i].state === "suspended") {
+						return true;
+					}
+				}
+				return false;
+			}
+
+			function refreshAudioPill() {
+				if (!audioUnlockBtn) return;
+				var shouldShow = bootState.ready && !audioUnlocked && hasSuspendedAudio();
+				audioUnlockBtn.classList.toggle("visible", shouldShow);
+			}
+
+			function unlockAudio() {
+				var tasks = [];
+				for (var i = 0; i < trackedAudioContexts.length; i++) {
+					var ctx = trackedAudioContexts[i];
+					if (ctx && ctx.state === "suspended" && typeof ctx.resume === "function") {
+						try {
+							tasks.push(ctx.resume().catch(function () {}));
+						} catch (_e) {}
+					}
+				}
+				return Promise.all(tasks).then(function () {
+					if (!hasSuspendedAudio()) {
+						audioUnlocked = true;
+					}
+					refreshAudioPill();
+					return audioUnlocked;
+				});
+			}
+
+			function updateRotateBanner() {
+				if (!rotateBannerEl) return;
+				var show = !rotateDismissed && isPortrait() && window.innerWidth <= 920;
+				rotateBannerEl.classList.toggle("visible", show);
+			}
+
+			function handleFirstGesture() {
+				unlockAudio();
+				var loadingEl = document.getElementById("loading-overlay");
+				if (loadingEl && !loadingEl.classList.contains("hidden")) {
+					return;
+				}
+				var canvasEl = document.getElementById("canvas");
+				if (canvasEl && document.activeElement !== canvasEl) {
+					try { canvasEl.focus({ preventScroll: true }); } catch (_e) {}
+				}
+			}
+
+			window.addEventListener("pointerdown", handleFirstGesture, { capture: true, passive: true });
+			window.addEventListener("touchstart", handleFirstGesture, { capture: true, passive: true });
+			window.addEventListener("keydown", handleFirstGesture, { capture: true, passive: true });
+			window.addEventListener("resize", function () {
+				updateRotateBanner();
+				updateFullscreenLabel();
+			});
+			window.addEventListener("orientationchange", function () {
+				rotateDismissed = false;
+				setTimeout(updateRotateBanner, 120);
+			});
+			document.addEventListener("fullscreenchange", updateFullscreenLabel);
+			document.addEventListener("webkitfullscreenchange", updateFullscreenLabel);
+
+			// Prevent iOS Safari pinch-zoom gesture and canvas long-press context menu.
+			document.addEventListener("gesturestart", function (e) { e.preventDefault(); }, { passive: false });
+			document.addEventListener("gesturechange", function (e) { e.preventDefault(); }, { passive: false });
+			var canvasNode = document.getElementById("canvas");
+			if (canvasNode) {
+				canvasNode.addEventListener("contextmenu", function (e) { e.preventDefault(); });
+			}
+
+			if (rotateDismissBtn) {
+				rotateDismissBtn.addEventListener("click", function () {
+					rotateDismissed = true;
+					updateRotateBanner();
+				});
+			}
+			if (audioUnlockBtn) {
+				audioUnlockBtn.addEventListener("click", function () {
+					unlockAudio();
+				});
+			}
+			if (fullscreenBtn) {
+				fullscreenBtn.addEventListener("click", function () {
+					toggleFullscreen();
+				});
+			}
+
+			updateRotateBanner();
+
+			// Clean JS bridge exposed for GDScript (`JavaScriptBridge.eval`) and diagnostics.
+			window.luckyMikaWeb = {
+				getSafeAreaInsets: readSafeAreaInsets,
+				getSafeAreaInsetsJson: function () { return JSON.stringify(readSafeAreaInsets()); },
+				isTouchForced: isTouchForced,
+				isMobileBrowser: isMobileBrowser,
+				isPortrait: isPortrait,
+				canFullscreen: canFullscreen,
+				isFullscreen: isFullscreen,
+				toggleFullscreen: toggleFullscreen,
+				unlockAudio: unlockAudio,
+				isAudioUnlocked: function () { return audioUnlocked; },
+				getBootState: function () {
+					return {
+						ready: bootState.ready,
+						progress: bootState.progress,
+						error: bootState.error,
+						webgl2: bootState.webgl2
+					};
+				},
+				_setBootState: function (patch) {
+					for (var k in patch) {
+						if (Object.prototype.hasOwnProperty.call(patch, k)) {
+							bootState[k] = patch[k];
+						}
+					}
+					updateFullscreenLabel();
+					refreshAudioPill();
+				}
+			};
+		})();
+	</script>
+
+	<script src="$GODOT_URL"></script>
+	<script>
+		(function () {
+			"use strict";
+
+			var GODOT_CONFIG = $GODOT_CONFIG;
+			var GODOT_THREADS_ENABLED = $GODOT_THREADS_ENABLED;
+
+			var overlayEl = document.getElementById("loading-overlay");
+			var progressFillEl = document.getElementById("progress-fill");
+			var progressTrackEl = document.getElementById("progress-track");
+			var statusTextEl = document.getElementById("status-text");
+			var progressBytesEl = document.getElementById("progress-bytes");
+			var errorBoxEl = document.getElementById("error-box");
+			var errorTitleEl = document.getElementById("error-title");
+			var errorMessageEl = document.getElementById("error-message");
+			var errorDetailEl = document.getElementById("error-detail");
+			var retryBtnEl = document.getElementById("retry-btn");
+			var enterWrapEl = document.getElementById("enter-wrap");
+			var enterGameBtnEl = document.getElementById("enter-game-btn");
+			var overlayDismissed = false;
+
+			function dismissOpeningOverlay() {
+				if (overlayDismissed) return;
+				overlayDismissed = true;
+				if (window.luckyMikaWeb && window.luckyMikaWeb.unlockAudio) {
+					window.luckyMikaWeb.unlockAudio();
+				}
+				var canvasEl = document.getElementById("canvas");
+				if (canvasEl) {
+					try { canvasEl.focus({ preventScroll: true }); } catch (_e) {}
+				}
+				if (overlayEl) {
+					overlayEl.classList.add("hidden");
+					setTimeout(function () {
+						if (overlayEl && overlayEl.classList.contains("hidden")) {
+							overlayEl.style.display = "none";
+						}
+					}, 420);
+				}
+			}
+
+			if (enterGameBtnEl) {
+				enterGameBtnEl.addEventListener("click", dismissOpeningOverlay);
+			}
+			window.addEventListener("keydown", function (e) {
+				if (!overlayDismissed && enterWrapEl && enterWrapEl.classList.contains("visible")) {
+					if (e.key === "Enter" || e.key === " ") {
+						e.preventDefault();
+						dismissOpeningOverlay();
+					}
+				}
+			});
+
+			if (retryBtnEl) {
+				retryBtnEl.addEventListener("click", function () {
+					window.location.reload();
+				});
+			}
+
+			function formatMB(bytes) {
+				return (bytes / (1024 * 1024)).toFixed(1) + " MB";
+			}
+
+			function setStatus(text, detail) {
+				if (statusTextEl) statusTextEl.textContent = text;
+				if (progressBytesEl && typeof detail === "string") {
+					progressBytesEl.textContent = detail;
+				}
+			}
+
+			function setProgress(current, total) {
+				if (!progressFillEl || !progressTrackEl) return;
+				if (total > 0 && current > 0) {
+					var pct = Math.max(0, Math.min(100, Math.round((current / total) * 100)));
+					progressFillEl.classList.remove("indeterminate");
+					progressFillEl.style.width = pct + "%";
+					progressTrackEl.setAttribute("aria-valuenow", String(pct));
+					setStatus(pct >= 100 ? "正在初始化渲染与字体…" : "正在加载游戏资源…", pct + "% · " + formatMB(current) + " / " + formatMB(total));
+					if (window.luckyMikaWeb && window.luckyMikaWeb._setBootState) {
+						window.luckyMikaWeb._setBootState({ progress: pct });
+					}
+				} else {
+					progressFillEl.classList.add("indeterminate");
+					setStatus("正在下载游戏引擎…", "加载中");
+				}
+			}
+
+			function showError(title, friendlyMessage, detail) {
+				if (progressFillEl) {
+					progressFillEl.classList.remove("indeterminate");
+				}
+				setStatus("启动遇到问题", "");
+				if (errorTitleEl) errorTitleEl.textContent = title || "无法启动游戏";
+				if (errorMessageEl) errorMessageEl.textContent = friendlyMessage || "浏览器初始化失败，请刷新重试。";
+				if (errorDetailEl) errorDetailEl.textContent = detail ? String(detail) : "";
+				if (errorBoxEl) errorBoxEl.classList.add("visible");
+				if (overlayEl) overlayEl.classList.remove("hidden");
+				if (window.luckyMikaWeb && window.luckyMikaWeb._setBootState) {
+					window.luckyMikaWeb._setBootState({ error: String(detail || friendlyMessage || title) });
+				}
+			}
+
+			function checkWebGL2Support() {
+				try {
+					var testCanvas = document.createElement("canvas");
+					var gl = testCanvas.getContext("webgl2");
+					return !!gl;
+				} catch (_e) {
+					return false;
+				}
+			}
+
+			var hasWebGL2 = checkWebGL2Support();
+			if (window.luckyMikaWeb && window.luckyMikaWeb._setBootState) {
+				window.luckyMikaWeb._setBootState({ webgl2: hasWebGL2 });
+			}
+
+			if (!hasWebGL2) {
+				showError(
+					"当前浏览器不支持 WebGL2",
+					"《幸运米卡》需要 WebGL2 渲染支持。请使用较新版本的 iOS Safari（15+）或 Android Chrome，并确认未禁用硬件加速。",
+					"WebGL2RenderingContext unavailable"
+				);
+				return;
+			}
+
+			if (typeof Engine === "undefined") {
+				showError(
+					"引擎脚本未能加载",
+					"请确认本地服务正在运行，且 dist/web/ 目录包含完整的导出文件。",
+					"Godot Engine loader ($GODOT_URL) not defined"
+				);
+				return;
+			}
+
+			var missing = Engine.getMissingFeatures({ threads: GODOT_THREADS_ENABLED });
+			if (missing.length !== 0) {
+				showError(
+					"浏览器缺少运行所需特性",
+					"当前浏览器或页面环境不满足以下运行条件，建议使用新版 Chrome 或 Safari 打开。",
+					missing.join("\n")
+				);
+				return;
+			}
+
+			var engine = new Engine(GODOT_CONFIG);
+			setProgress(0, 0);
+
+			engine.startGame({
+				onProgress: function (current, total) {
+					setProgress(current, total);
+				}
+			}).then(function () {
+				if (window.luckyMikaWeb && window.luckyMikaWeb._setBootState) {
+					window.luckyMikaWeb._setBootState({ ready: true, progress: 100 });
+				}
+				if (progressFillEl && progressTrackEl) {
+					progressFillEl.classList.remove("indeterminate");
+					progressFillEl.style.width = "100%";
+					progressTrackEl.setAttribute("aria-valuenow", "100");
+				}
+				setStatus("加载完成 · 请确认声明后进入", "100%");
+				if (enterWrapEl) {
+					enterWrapEl.classList.add("visible");
+				}
+				if (enterGameBtnEl) {
+					try { enterGameBtnEl.focus({ preventScroll: true }); } catch (_e) {}
+				}
+				// Re-check AudioContext state slightly after boot in case Godot opens audio lazily.
+				setTimeout(function () {
+					if (window.luckyMikaWeb && window.luckyMikaWeb._setBootState) {
+						window.luckyMikaWeb._setBootState({ ready: true });
+					}
+				}, 600);
+			}).catch(function (err) {
+				console.error("[LuckyMika Web] boot failed:", err);
+				showError(
+					"游戏启动失败",
+					"资源加载中断或浏览器内存不足。可关闭其他后台标签页后点击下方重试。",
+					err && err.message ? err.message : String(err)
+				);
+			});
+		})();
+	</script>
+</body>
+</html>

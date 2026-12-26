@@ -1,0 +1,23 @@
+{
+  "texture": "fx_impact_light_player.png",
+  "cell_w": 160,
+  "cell_h": 128,
+  "frames": 16,
+  "fps": 30,
+  "loop": false,
+  "anchor": {
+    "x": 52.0,
+    "y": 64.0
+  },
+  "columns": 8,
+  "z_band": "impact_light",
+  "variant": "player",
+  "alpha_binary": true,
+  "palette_locked": "assets/art/palette/palette.soft.lock.json",
+  "source": "project:tools/build_brawler_vfx.py (Route-A soft-vector brawler VFX)",
+  "source_license": "project",
+  "content_frames": [
+    0,
+    7
+  ]
+}

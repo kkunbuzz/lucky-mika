@@ -1,0 +1,442 @@
+{
+  "generated_by": "tools/import_mini_boss_v3.py",
+  "source": "<local-source>",
+  "source_export_version": "3.1",
+  "cell": 256,
+  "target_height": 232,
+  "idle_frames_per_character": 4,
+  "characters": {
+    "boss_v3_foreman": {
+      "folder": "Idle",
+      "label": "压铸监工机",
+      "mirror_h": false,
+      "art_faces_right": true,
+      "scale": 1.75,
+      "source_indices": {
+        "idle": {
+          "animation": "animation",
+          "indices": [
+            0,
+            2,
+            4,
+            7
+          ]
+        },
+        "walk": {
+          "animation": "Walking",
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6
+          ]
+        },
+        "attack": {
+          "animation": "A",
+          "indices": [
+            0,
+            2,
+            4,
+            6
+          ]
+        },
+        "hurt": {
+          "animation": "Taking_Punch",
+          "indices": [
+            0,
+            2,
+            4
+          ]
+        },
+        "down": {
+          "animation": "Falling_Back_Death",
+          "indices": [
+            2,
+            4,
+            5,
+            6
+          ]
+        },
+        "cast": {
+          "animation": "A",
+          "indices": [
+            0,
+            2,
+            4
+          ]
+        }
+      },
+      "sheet": "assets/art/cast/boss_v3_foreman_sheet.png",
+      "independent_strips": {
+        "attack_2": {
+          "path": "assets/art/cast/boss_v3_foreman_attack_2.png",
+          "file": "boss_v3_foreman_attack_2.png",
+          "frames": 8,
+          "speed": 14.0,
+          "loop": false,
+          "frame_size": 256,
+          "source_pack": "selected_characters-4",
+          "source_folder": "Idle_3",
+          "source_animation": "A2",
+          "source_direction": "south",
+          "flip_h": false,
+          "scale": 1.75
+        },
+        "heavy": {
+          "path": "assets/art/cast/boss_v3_foreman_heavy.png",
+          "file": "boss_v3_foreman_heavy.png",
+          "frames": 9,
+          "speed": 12.0,
+          "loop": false,
+          "frame_size": 256,
+          "source_pack": "selected_characters-4",
+          "source_folder": "Idle_3",
+          "source_animation": "zhongji",
+          "source_direction": "south",
+          "flip_h": false,
+          "scale": 1.75
+        },
+        "push": {
+          "path": "assets/art/cast/boss_v3_foreman_push.png",
+          "file": "boss_v3_foreman_push.png",
+          "frames": 9,
+          "speed": 12.0,
+          "loop": false,
+          "frame_size": 256,
+          "source_pack": "selected_characters-4",
+          "source_folder": "Idle_3",
+          "source_animation": "push",
+          "source_direction": "south",
+          "flip_h": false,
+          "scale": 1.75
+        }
+      }
+    },
+    "boss_v3_poplar": {
+      "folder": "Idle_2",
+      "label": "胡杨看守机",
+      "mirror_h": true,
+      "art_faces_right": false,
+      "scale": 1.8646616541353382,
+      "source_indices": {
+        "idle": {
+          "animation": "animation",
+          "indices": [
+            0,
+            2,
+            4,
+            7
+          ]
+        },
+        "walk": {
+          "animation": "Walking",
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6
+          ]
+        },
+        "attack": {
+          "animation": "A",
+          "indices": [
+            0,
+            2,
+            4,
+            6
+          ]
+        },
+        "hurt": {
+          "animation": "Taking_Punch",
+          "indices": [
+            0,
+            2,
+            4
+          ]
+        },
+        "down": {
+          "animation": "Falling_Back_Death",
+          "indices": [
+            2,
+            4,
+            5,
+            6
+          ]
+        },
+        "cast": {
+          "animation": "A",
+          "indices": [
+            0,
+            2,
+            4
+          ]
+        }
+      },
+      "sheet": "assets/art/cast/boss_v3_poplar_sheet.png",
+      "independent_strips": {
+        "attack_2": {
+          "path": "assets/art/cast/boss_v3_poplar_attack_2.png",
+          "file": "boss_v3_poplar_attack_2.png",
+          "frames": 8,
+          "speed": 14.0,
+          "loop": false,
+          "frame_size": 256,
+          "source_pack": "selected_characters-4",
+          "source_folder": "Idle_7",
+          "source_animation": "A2",
+          "source_direction": "south",
+          "flip_h": true,
+          "scale": 1.864662
+        },
+        "heavy": {
+          "path": "assets/art/cast/boss_v3_poplar_heavy.png",
+          "file": "boss_v3_poplar_heavy.png",
+          "frames": 9,
+          "speed": 12.0,
+          "loop": false,
+          "frame_size": 256,
+          "source_pack": "selected_characters-4",
+          "source_folder": "Idle_7",
+          "source_animation": "zhong_ji",
+          "source_direction": "south",
+          "flip_h": true,
+          "scale": 1.864662
+        },
+        "push": {
+          "path": "assets/art/cast/boss_v3_poplar_push.png",
+          "file": "boss_v3_poplar_push.png",
+          "frames": 9,
+          "speed": 12.0,
+          "loop": false,
+          "frame_size": 256,
+          "source_pack": "selected_characters-4",
+          "source_folder": "Idle_7",
+          "source_animation": "push",
+          "source_direction": "south",
+          "flip_h": true,
+          "scale": 1.864662
+        }
+      }
+    },
+    "boss_v3_surgeon": {
+      "folder": "Idle_3",
+      "label": "手术主管机",
+      "mirror_h": true,
+      "art_faces_right": false,
+      "scale": 1.8646616541353382,
+      "source_indices": {
+        "idle": {
+          "animation": "animation-a9c3b9ec",
+          "indices": [
+            0,
+            2,
+            4,
+            6
+          ]
+        },
+        "walk": {
+          "animation": "Scary_Walk",
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6
+          ]
+        },
+        "attack": {
+          "animation": "A-fbade1d5",
+          "indices": [
+            0,
+            2,
+            5,
+            7
+          ]
+        },
+        "hurt": {
+          "animation": "Taking_Punch",
+          "indices": [
+            0,
+            2,
+            4
+          ]
+        },
+        "down": {
+          "animation": "Falling_Back_Death",
+          "indices": [
+            2,
+            4,
+            5,
+            6
+          ]
+        },
+        "cast": {
+          "animation": "A-fbade1d5",
+          "indices": [
+            0,
+            2,
+            5
+          ]
+        }
+      },
+      "sheet": "assets/art/cast/boss_v3_surgeon_sheet.png",
+      "independent_strips": {
+        "attack_2": {
+          "path": "assets/art/cast/boss_v3_surgeon_attack_2.png",
+          "file": "boss_v3_surgeon_attack_2.png",
+          "frames": 9,
+          "speed": 14.0,
+          "loop": false,
+          "frame_size": 256,
+          "source_pack": "selected_characters-4",
+          "source_folder": "Idle_6",
+          "source_animation": "A2",
+          "source_direction": "south",
+          "flip_h": true,
+          "scale": 1.864662
+        },
+        "heavy": {
+          "path": "assets/art/cast/boss_v3_surgeon_heavy.png",
+          "file": "boss_v3_surgeon_heavy.png",
+          "frames": 6,
+          "speed": 12.0,
+          "loop": false,
+          "frame_size": 256,
+          "source_pack": "selected_characters-4",
+          "source_folder": "Idle_6",
+          "source_animation": "zhong_ji",
+          "source_direction": "south",
+          "flip_h": true,
+          "scale": 1.864662
+        },
+        "push": {
+          "path": "assets/art/cast/boss_v3_surgeon_push.png",
+          "file": "boss_v3_surgeon_push.png",
+          "frames": 7,
+          "speed": 12.0,
+          "loop": false,
+          "frame_size": 256,
+          "source_pack": "selected_characters-4",
+          "source_folder": "Idle_6",
+          "source_animation": "push",
+          "source_direction": "south",
+          "flip_h": true,
+          "scale": 1.864662
+        }
+      }
+    },
+    "boss_v3_crystal": {
+      "folder": "Idle_4",
+      "label": "水晶守卫机",
+      "mirror_h": true,
+      "art_faces_right": false,
+      "scale": 1.6756756756756757,
+      "source_indices": {
+        "idle": {
+          "animation": "animation-6bee213c",
+          "indices": [
+            0,
+            2,
+            3,
+            6
+          ]
+        },
+        "walk": {
+          "animation": "Walking",
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6
+          ]
+        },
+        "attack": {
+          "animation": "A",
+          "indices": [
+            0,
+            2,
+            4,
+            6
+          ]
+        },
+        "hurt": {
+          "animation": "Taking_Punch",
+          "indices": [
+            0,
+            2,
+            4
+          ]
+        },
+        "down": {
+          "animation": "death",
+          "indices": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "cast": {
+          "animation": "A",
+          "indices": [
+            0,
+            2,
+            4
+          ]
+        }
+      },
+      "sheet": "assets/art/cast/boss_v3_crystal_sheet.png",
+      "independent_strips": {
+        "attack_2": {
+          "path": "assets/art/cast/boss_v3_crystal_attack_2.png",
+          "file": "boss_v3_crystal_attack_2.png",
+          "frames": 8,
+          "speed": 14.0,
+          "loop": false,
+          "frame_size": 256,
+          "source_pack": "selected_characters-4",
+          "source_folder": "Idle_4",
+          "source_animation": "A2",
+          "source_direction": "south",
+          "flip_h": true,
+          "scale": 1.675676
+        },
+        "heavy": {
+          "path": "assets/art/cast/boss_v3_crystal_heavy.png",
+          "file": "boss_v3_crystal_heavy.png",
+          "frames": 13,
+          "speed": 12.0,
+          "loop": false,
+          "frame_size": 256,
+          "source_pack": "selected_characters-4",
+          "source_folder": "Idle_4",
+          "source_animation": "zhongji",
+          "source_direction": "south",
+          "flip_h": true,
+          "scale": 1.675676
+        },
+        "push": {
+          "path": "assets/art/cast/boss_v3_crystal_push.png",
+          "file": "boss_v3_crystal_push.png",
+          "frames": 7,
+          "speed": 12.0,
+          "loop": false,
+          "frame_size": 256,
+          "source_pack": "selected_characters-4",
+          "source_folder": "Idle_4",
+          "source_animation": "push",
+          "source_direction": "south",
+          "flip_h": true,
+          "scale": 1.675676
+        }
+      }
+    }
+  }
+}

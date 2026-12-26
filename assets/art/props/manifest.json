@@ -1,0 +1,161 @@
+{
+  "status": "approved",
+  "approved_by_user": "2026-12-22",
+  "palette": "assets/art/palette/palette.soft.lock.json",
+  "source_batch": "assets/art/raw/battle_props/batch_2026-12-22",
+  "assets": {
+    "prop_supply_crate.png": {
+      "description": "street supply crate (Crate A)",
+      "pixellab_job_id": "f486cf18-c295-42bd-bc48-de97a72f692e",
+      "source": "assets/art/raw/battle_props/batch_2026-12-22/soft/crate_a_soft32.png",
+      "size": [
+        49,
+        46
+      ],
+      "bbox": [
+        45,
+        42
+      ],
+      "colors": 17,
+      "semi_pixels": 0,
+      "off_palette": 0,
+      "pure_black": 0
+    },
+    "prop_medkit.png": {
+      "description": "crate medkit pickup (Medkit A)",
+      "pixellab_job_id": "c4bf3ff6-7dd6-4653-9b85-e9e7294e7c45",
+      "source": "assets/art/raw/battle_props/batch_2026-12-22/soft/medkit_a_soft32.png",
+      "size": [
+        25,
+        25
+      ],
+      "bbox": [
+        21,
+        21
+      ],
+      "colors": 18,
+      "semi_pixels": 0,
+      "off_palette": 0,
+      "pure_black": 0
+    },
+    "prop_lucky_die_ground.png": {
+      "description": "ground lucky die pickup (Ground Die A)",
+      "pixellab_job_id": "ab5dd5de-8322-44bd-b289-49e2951671ad",
+      "source": "assets/art/raw/battle_props/batch_2026-12-22/soft/lucky_die_ground_a_soft32.png",
+      "size": [
+        24,
+        26
+      ],
+      "bbox": [
+        20,
+        22
+      ],
+      "colors": 13,
+      "semi_pixels": 0,
+      "off_palette": 0,
+      "pure_black": 0
+    },
+    "prop_lucky_die_melee_1.png": {
+      "description": "melee lucky_six popup die face 1 (Melee Die B)",
+      "pixellab_job_id": "93c0fe88-50c5-44b3-a5e5-715bd152c54b",
+      "source": "assets/art/raw/battle_props/batch_2026-12-22/soft/lucky_die_melee_b_soft32.png",
+      "size": [
+        26,
+        26
+      ],
+      "bbox": [
+        22,
+        22
+      ],
+      "colors": 15,
+      "semi_pixels": 0,
+      "off_palette": 0,
+      "pure_black": 0
+    },
+    "prop_lucky_die_melee_2.png": {
+      "description": "melee lucky_six popup die face 2 (Melee Die B)",
+      "pixellab_job_id": "93c0fe88-50c5-44b3-a5e5-715bd152c54b",
+      "source": "assets/art/raw/battle_props/batch_2026-12-22/soft/lucky_die_melee_b_soft32.png",
+      "size": [
+        26,
+        26
+      ],
+      "bbox": [
+        22,
+        22
+      ],
+      "colors": 13,
+      "semi_pixels": 0,
+      "off_palette": 0,
+      "pure_black": 0
+    },
+    "prop_lucky_die_melee_3.png": {
+      "description": "melee lucky_six popup die face 3 (Melee Die B)",
+      "pixellab_job_id": "93c0fe88-50c5-44b3-a5e5-715bd152c54b",
+      "source": "assets/art/raw/battle_props/batch_2026-12-22/soft/lucky_die_melee_b_soft32.png",
+      "size": [
+        26,
+        26
+      ],
+      "bbox": [
+        22,
+        22
+      ],
+      "colors": 13,
+      "semi_pixels": 0,
+      "off_palette": 0,
+      "pure_black": 0
+    },
+    "prop_lucky_die_melee_4.png": {
+      "description": "melee lucky_six popup die face 4 (Melee Die B)",
+      "pixellab_job_id": "93c0fe88-50c5-44b3-a5e5-715bd152c54b",
+      "source": "assets/art/raw/battle_props/batch_2026-12-22/soft/lucky_die_melee_b_soft32.png",
+      "size": [
+        26,
+        26
+      ],
+      "bbox": [
+        22,
+        22
+      ],
+      "colors": 13,
+      "semi_pixels": 0,
+      "off_palette": 0,
+      "pure_black": 0
+    },
+    "prop_lucky_die_melee_5.png": {
+      "description": "melee lucky_six popup die face 5 (Melee Die B)",
+      "pixellab_job_id": "93c0fe88-50c5-44b3-a5e5-715bd152c54b",
+      "source": "assets/art/raw/battle_props/batch_2026-12-22/soft/lucky_die_melee_b_soft32.png",
+      "size": [
+        26,
+        26
+      ],
+      "bbox": [
+        22,
+        22
+      ],
+      "colors": 13,
+      "semi_pixels": 0,
+      "off_palette": 0,
+      "pure_black": 0
+    },
+    "prop_lucky_die_melee_6.png": {
+      "description": "melee lucky_six popup die face 6 (Melee Die B)",
+      "pixellab_job_id": "93c0fe88-50c5-44b3-a5e5-715bd152c54b",
+      "source": "assets/art/raw/battle_props/batch_2026-12-22/soft/lucky_die_melee_b_soft32.png",
+      "size": [
+        26,
+        26
+      ],
+      "bbox": [
+        22,
+        22
+      ],
+      "colors": 16,
+      "semi_pixels": 0,
+      "off_palette": 0,
+      "pure_black": 0
+    }
+  }
+}

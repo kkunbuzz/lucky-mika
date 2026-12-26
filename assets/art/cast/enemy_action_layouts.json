@@ -1,0 +1,1046 @@
+{
+  "generated_by": "tools/import_minion_pixellab_v2.py",
+  "source": "selected_characters-2",
+  "source_export_version": "3.1",
+  "frame_size": 160,
+  "characters": {
+    "enemy_scout": {
+      "number": 12,
+      "source_character": "间谍机 12 号 (M5 Rework 256)",
+      "source_direction": "east",
+      "source_flip_h": false,
+      "art_faces_right": true,
+      "frame_size": 256,
+      "scale": 1.0,
+      "disable_static_rig": true,
+      "m5_animated": true,
+      "sheet": "assets/art/cast/enemy_scout_sheet.png",
+      "animations": {
+        "idle": {
+          "start": 0,
+          "frames": 4,
+          "speed": 8.0,
+          "loop": true
+        },
+        "walk": {
+          "start": 4,
+          "frames": 8,
+          "speed": 10.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 12,
+          "frames": 8,
+          "speed": 16.0,
+          "loop": false
+        },
+        "hurt": {
+          "start": 20,
+          "frames": 4,
+          "speed": 12.0,
+          "loop": false
+        },
+        "down": {
+          "start": 24,
+          "frames": 8,
+          "speed": 10.0,
+          "loop": false
+        }
+      },
+      "independent_strips": {
+        "attack_2": {
+          "path": "assets/art/cast/enemy_scout_attack_2.png",
+          "file": "enemy_scout_attack_2.png",
+          "frames": 8,
+          "speed": 16.0,
+          "loop": false,
+          "frame_size": 256,
+          "art_faces_right": true,
+          "scale": 1.0
+        }
+      },
+      "knockback_sheet": "assets/art/cast/enemy_scout_knockback.png",
+      "knockback_frames": 4
+    },
+    "enemy_worker": {
+      "number": 27,
+      "source_character": "EN-27 Patrol v2 256",
+      "source_direction": "east",
+      "source_flip_h": false,
+      "art_faces_right": true,
+      "frame_size": 256,
+      "scale": 1.0,
+      "sheet": "assets/art/cast/enemy_worker_sheet.png",
+      "sources": {
+        "idle": "idle",
+        "walk": "walk",
+        "attack": "attack",
+        "hurt": "hurt",
+        "down": "down"
+      },
+      "animations": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "speed": 8.0,
+          "loop": true
+        },
+        "walk": {
+          "start": 8,
+          "frames": 8,
+          "speed": 10.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 16,
+          "frames": 8,
+          "speed": 14.0,
+          "loop": false
+        },
+        "hurt": {
+          "start": 24,
+          "frames": 8,
+          "speed": 12.0,
+          "loop": false
+        },
+        "down": {
+          "start": 32,
+          "frames": 8,
+          "speed": 10.0,
+          "loop": false
+        }
+      },
+      "independent_strips": {
+        "attack_2": {
+          "path": "assets/art/cast/enemy_worker_attack_2.png",
+          "file": "enemy_worker_attack_2.png",
+          "frames": 8,
+          "speed": 20.0,
+          "loop": false,
+          "frame_size": 256,
+          "source_pack": "v2_256_derived",
+          "source_sheet": "assets/art/cast/enemy_worker_sheet.png",
+          "source_sheet_sha256": "1c2b14b431786f40147f30aeb4de10479490eb823a170e83aaa685f1c8cb63b2",
+          "source_direction": "east",
+          "flip_h": false,
+          "scale": 1.0
+        }
+      },
+      "knockback_sheet": "assets/art/cast/enemy_worker_knockback.png",
+      "knockback_frames": 10
+    },
+    "enemy_guard": {
+      "number": 41,
+      "source_character": "EN-41 Guard v2 256",
+      "source_direction": "east",
+      "source_flip_h": false,
+      "art_faces_right": true,
+      "frame_size": 256,
+      "scale": 1.0,
+      "sheet": "assets/art/cast/enemy_guard_sheet.png",
+      "sources": {
+        "idle": "idle",
+        "walk": "walk",
+        "attack": "attack",
+        "hurt": "hurt",
+        "down": "down"
+      },
+      "animations": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "speed": 8.0,
+          "loop": true
+        },
+        "walk": {
+          "start": 8,
+          "frames": 8,
+          "speed": 10.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 16,
+          "frames": 8,
+          "speed": 14.0,
+          "loop": false
+        },
+        "hurt": {
+          "start": 24,
+          "frames": 8,
+          "speed": 12.0,
+          "loop": false
+        },
+        "down": {
+          "start": 32,
+          "frames": 8,
+          "speed": 10.0,
+          "loop": false
+        }
+      },
+      "independent_strips": {
+        "attack_2": {
+          "path": "assets/art/cast/enemy_guard_attack_2.png",
+          "file": "enemy_guard_attack_2.png",
+          "frames": 8,
+          "speed": 20.0,
+          "loop": false,
+          "frame_size": 256,
+          "source_pack": "v2_256_derived",
+          "source_sheet": "assets/art/cast/enemy_guard_sheet.png",
+          "source_sheet_sha256": "f485673800a9c15d9e064c129d2b534ec94c5f075a6183bee7980780492b628e",
+          "source_direction": "east",
+          "flip_h": false,
+          "scale": 1.0
+        }
+      },
+      "knockback_sheet": "assets/art/cast/enemy_guard_knockback.png",
+      "knockback_frames": 10
+    },
+    "enemy_mortar": {
+      "number": 85,
+      "source_character": "投弹机 85 号 (M5 Rework 256)",
+      "source_direction": "east",
+      "source_flip_h": false,
+      "art_faces_right": true,
+      "frame_size": 256,
+      "scale": 1.0,
+      "disable_static_rig": true,
+      "m5_animated": true,
+      "sheet": "assets/art/cast/enemy_mortar_sheet.png",
+      "animations": {
+        "idle": {
+          "start": 0,
+          "frames": 4,
+          "speed": 8.0,
+          "loop": true
+        },
+        "walk": {
+          "start": 4,
+          "frames": 8,
+          "speed": 10.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 12,
+          "frames": 8,
+          "speed": 14.0,
+          "loop": false
+        },
+        "cast": {
+          "start": 20,
+          "frames": 4,
+          "speed": 10.0,
+          "loop": false
+        },
+        "hurt": {
+          "start": 24,
+          "frames": 4,
+          "speed": 12.0,
+          "loop": false
+        },
+        "down": {
+          "start": 28,
+          "frames": 8,
+          "speed": 10.0,
+          "loop": false
+        }
+      },
+      "independent_strips": {
+        "attack_2": {
+          "path": "assets/art/cast/enemy_mortar_attack_2.png",
+          "file": "enemy_mortar_attack_2.png",
+          "frames": 8,
+          "speed": 14.0,
+          "loop": false,
+          "frame_size": 256,
+          "art_faces_right": true,
+          "scale": 1.0
+        }
+      },
+      "knockback_sheet": "assets/art/cast/enemy_mortar_knockback.png",
+      "knockback_frames": 4
+    },
+    "enemy_gunner": {
+      "number": 78,
+      "source_character": "EN-78 Gunner v2 256",
+      "source_direction": "east",
+      "source_flip_h": false,
+      "art_faces_right": true,
+      "frame_size": 256,
+      "scale": 1.0,
+      "sheet": "assets/art/cast/enemy_gunner_sheet.png",
+      "sources": {
+        "idle": "idle",
+        "walk": "walk",
+        "attack": "attack",
+        "hurt": "hurt",
+        "down": "down"
+      },
+      "animations": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "speed": 8.0,
+          "loop": true
+        },
+        "walk": {
+          "start": 8,
+          "frames": 8,
+          "speed": 10.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 16,
+          "frames": 8,
+          "speed": 14.0,
+          "loop": false
+        },
+        "hurt": {
+          "start": 24,
+          "frames": 8,
+          "speed": 12.0,
+          "loop": false
+        },
+        "down": {
+          "start": 32,
+          "frames": 8,
+          "speed": 10.0,
+          "loop": false
+        }
+      },
+      "independent_strips": {},
+      "knockback_sheet": "assets/art/cast/enemy_gunner_knockback.png",
+      "knockback_frames": 10
+    },
+    "boss_lilliput_spider": {
+      "number": 84,
+      "source_character": "蛛卫 84 号 (M5 Rework 256)",
+      "source_direction": "east",
+      "source_flip_h": false,
+      "art_faces_right": true,
+      "frame_size": 256,
+      "scale": 1.0,
+      "disable_static_rig": true,
+      "m5_animated": true,
+      "sheet": "assets/art/cast/boss_lilliput_spider_sheet.png",
+      "animations": {
+        "idle": {
+          "start": 0,
+          "frames": 4,
+          "speed": 8.0,
+          "loop": true
+        },
+        "walk": {
+          "start": 4,
+          "frames": 8,
+          "speed": 10.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 12,
+          "frames": 8,
+          "speed": 14.0,
+          "loop": false
+        },
+        "hurt": {
+          "start": 20,
+          "frames": 4,
+          "speed": 12.0,
+          "loop": false
+        },
+        "down": {
+          "start": 24,
+          "frames": 8,
+          "speed": 10.0,
+          "loop": false
+        }
+      },
+      "independent_strips": {
+        "attack_2": {
+          "path": "assets/art/cast/boss_lilliput_spider_attack_2.png",
+          "file": "boss_lilliput_spider_attack_2.png",
+          "frames": 8,
+          "speed": 14.0,
+          "loop": false,
+          "frame_size": 256,
+          "art_faces_right": true,
+          "scale": 1.0
+        },
+        "heavy": {
+          "path": "assets/art/cast/boss_lilliput_spider_heavy.png",
+          "file": "boss_lilliput_spider_heavy.png",
+          "frames": 8,
+          "speed": 12.0,
+          "loop": false,
+          "frame_size": 256,
+          "art_faces_right": true,
+          "scale": 1.0
+        },
+        "push": {
+          "path": "assets/art/cast/boss_lilliput_spider_push.png",
+          "file": "boss_lilliput_spider_push.png",
+          "frames": 8,
+          "speed": 12.0,
+          "loop": false,
+          "frame_size": 256,
+          "art_faces_right": true,
+          "scale": 1.0
+        }
+      }
+    },
+    "boss99_p1": {
+      "frame_size": 320,
+      "sheet": "assets/art/cast/boss99_p1_sheet.png",
+      "art_faces_right": true,
+      "scale": 1.230769,
+      "source_pack": "selected_characters-4",
+      "source_folder": "Idle_5",
+      "source_direction": "south-west",
+      "mirror_h": true,
+      "repaired_frames": [],
+      "animations": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "speed": 8.0,
+          "loop": true
+        },
+        "walk": {
+          "start": 8,
+          "frames": 8,
+          "speed": 10.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 16,
+          "frames": 16,
+          "speed": 18.0,
+          "loop": false
+        },
+        "hurt": {
+          "start": 32,
+          "frames": 6,
+          "speed": 12.0,
+          "loop": false
+        },
+        "down": {
+          "start": 38,
+          "frames": 7,
+          "speed": 10.0,
+          "loop": false
+        },
+        "cast": {
+          "start": 45,
+          "frames": 4,
+          "speed": 12.0,
+          "loop": false
+        }
+      },
+      "independent_strips": {
+        "attack_2": {
+          "path": "assets/art/cast/boss99_p1_attack_2.png",
+          "file": "boss99_p1_attack_2.png",
+          "frames": 8,
+          "speed": 14.0,
+          "loop": false,
+          "frame_size": 320,
+          "source_pack": "selected_characters-4",
+          "source_folder": "Idle_5",
+          "source_animation": "A2",
+          "source_direction": "south-west",
+          "flip_h": true,
+          "scale": 1.230769
+        },
+        "heavy": {
+          "path": "assets/art/cast/boss99_p1_heavy.png",
+          "file": "boss99_p1_heavy.png",
+          "frames": 7,
+          "speed": 12.0,
+          "loop": false,
+          "frame_size": 320,
+          "source_pack": "selected_characters-4",
+          "source_folder": "Idle_5",
+          "source_animation": "zhongji",
+          "source_direction": "south-west",
+          "flip_h": true,
+          "scale": 1.230769
+        },
+        "push": {
+          "path": "assets/art/cast/boss99_p1_push.png",
+          "file": "boss99_p1_push.png",
+          "frames": 7,
+          "speed": 12.0,
+          "loop": false,
+          "frame_size": 320,
+          "source_pack": "selected_characters-4",
+          "source_folder": "Idle_5",
+          "source_animation": "push",
+          "source_direction": "south-west",
+          "flip_h": true,
+          "scale": 1.230769
+        }
+      }
+    },
+    "boss99_p2": {
+      "frame_size": 320,
+      "sheet": "assets/art/cast/boss99_p2_sheet.png",
+      "art_faces_right": true,
+      "scale": 1.241379,
+      "source_pack": "selected_characters-4",
+      "source_folder": "Idle_2",
+      "source_direction": "south-west",
+      "mirror_h": true,
+      "repaired_frames": [
+        "south-west/frame_003.png<-frame_002.png"
+      ],
+      "animations": {
+        "idle": {
+          "start": 0,
+          "frames": 4,
+          "speed": 8.0,
+          "loop": true
+        },
+        "walk": {
+          "start": 4,
+          "frames": 8,
+          "speed": 10.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 12,
+          "frames": 8,
+          "speed": 16.0,
+          "loop": false
+        },
+        "hurt": {
+          "start": 20,
+          "frames": 6,
+          "speed": 12.0,
+          "loop": false
+        },
+        "down": {
+          "start": 26,
+          "frames": 7,
+          "speed": 10.0,
+          "loop": false
+        },
+        "cast": {
+          "start": 33,
+          "frames": 3,
+          "speed": 12.0,
+          "loop": false
+        }
+      },
+      "independent_strips": {
+        "attack_2": {
+          "path": "assets/art/cast/boss99_p2_attack_2.png",
+          "file": "boss99_p2_attack_2.png",
+          "frames": 8,
+          "speed": 14.0,
+          "loop": false,
+          "frame_size": 320,
+          "source_pack": "selected_characters-4",
+          "source_folder": "Idle_2",
+          "source_animation": "A2",
+          "source_direction": "south-west",
+          "flip_h": true,
+          "scale": 1.241379
+        },
+        "heavy": {
+          "path": "assets/art/cast/boss99_p2_heavy.png",
+          "file": "boss99_p2_heavy.png",
+          "frames": 8,
+          "speed": 12.0,
+          "loop": false,
+          "frame_size": 320,
+          "source_pack": "selected_characters-4",
+          "source_folder": "Idle_2",
+          "source_animation": "A3",
+          "source_direction": "south-west",
+          "flip_h": true,
+          "scale": 1.241379
+        },
+        "push": {
+          "path": "assets/art/cast/boss99_p2_push.png",
+          "file": "boss99_p2_push.png",
+          "frames": 7,
+          "speed": 12.0,
+          "loop": false,
+          "frame_size": 320,
+          "source_pack": "selected_characters-4",
+          "source_folder": "Idle_2",
+          "source_animation": "push",
+          "source_direction": "south-west",
+          "flip_h": true,
+          "scale": 1.241379
+        }
+      }
+    },
+    "cat": {
+      "frame_size": 160,
+      "art_faces_right": false,
+      "sheet": "assets/art/cast/cat_sheet_v3.png",
+      "animations": {
+        "idle": {
+          "start": 0,
+          "frames": 5,
+          "speed": 8.0,
+          "loop": true
+        },
+        "walk": {
+          "start": 5,
+          "frames": 8,
+          "speed": 10.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 13,
+          "frames": 8,
+          "speed": 12.0,
+          "loop": false
+        },
+        "hurt": {
+          "start": 21,
+          "frames": 5,
+          "speed": 10.0,
+          "loop": false
+        },
+        "down": {
+          "start": 26,
+          "frames": 5,
+          "speed": 8.0,
+          "loop": false
+        }
+      }
+    },
+    "dog": {
+      "frame_size": 160,
+      "art_faces_right": false,
+      "sheet": "assets/art/cast/dog_sheet_v3.png",
+      "animations": {
+        "idle": {
+          "start": 0,
+          "frames": 5,
+          "speed": 8.0,
+          "loop": true
+        },
+        "walk": {
+          "start": 5,
+          "frames": 8,
+          "speed": 10.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 13,
+          "frames": 8,
+          "speed": 12.0,
+          "loop": false
+        },
+        "hurt": {
+          "start": 21,
+          "frames": 5,
+          "speed": 10.0,
+          "loop": false
+        },
+        "down": {
+          "start": 26,
+          "frames": 5,
+          "speed": 8.0,
+          "loop": false
+        }
+      }
+    },
+    "shark": {
+      "frame_size": 160,
+      "art_faces_right": false,
+      "sheet": "assets/art/cast/shark_sheet_v3.png",
+      "animations": {
+        "idle": {
+          "start": 0,
+          "frames": 5,
+          "speed": 8.0,
+          "loop": true
+        },
+        "walk": {
+          "start": 5,
+          "frames": 8,
+          "speed": 10.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 13,
+          "frames": 8,
+          "speed": 12.0,
+          "loop": false
+        },
+        "hurt": {
+          "start": 21,
+          "frames": 5,
+          "speed": 10.0,
+          "loop": false
+        },
+        "down": {
+          "start": 26,
+          "frames": 5,
+          "speed": 8.0,
+          "loop": false
+        }
+      }
+    },
+    "boss_v3_foreman": {
+      "number": 92,
+      "source_character": "EN-92 Foreman v2 256",
+      "source_direction": "east",
+      "source_flip_h": false,
+      "art_faces_right": true,
+      "frame_size": 256,
+      "scale": 1.0,
+      "sheet": "assets/art/cast/boss_v3_foreman_sheet.png",
+      "sources": {
+        "idle": "idle",
+        "walk": "walk",
+        "attack": "attack",
+        "hurt": "hurt",
+        "down": "down"
+      },
+      "animations": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "speed": 8.0,
+          "loop": true
+        },
+        "walk": {
+          "start": 8,
+          "frames": 8,
+          "speed": 10.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 16,
+          "frames": 8,
+          "speed": 14.0,
+          "loop": false
+        },
+        "hurt": {
+          "start": 24,
+          "frames": 8,
+          "speed": 12.0,
+          "loop": false
+        },
+        "down": {
+          "start": 32,
+          "frames": 8,
+          "speed": 10.0,
+          "loop": false
+        }
+      },
+      "independent_strips": {
+        "attack_2": {
+          "path": "assets/art/cast/boss_v3_foreman_attack_2.png",
+          "file": "boss_v3_foreman_attack_2.png",
+          "frames": 8,
+          "speed": 14.0,
+          "loop": false,
+          "frame_size": 256,
+          "source_pack": "v2_256_derived",
+          "source_sheet": "assets/art/cast/boss_v3_foreman_sheet.png",
+          "source_sheet_sha256": "0f5d9a6d93fa11ea8b54ea7b07aee39475531c45764498c5df585366b00c32af",
+          "source_direction": "east",
+          "flip_h": false,
+          "scale": 1.0
+        },
+        "heavy": {
+          "path": "assets/art/cast/boss_v3_foreman_heavy.png",
+          "file": "boss_v3_foreman_heavy.png",
+          "frames": 9,
+          "speed": 12.0,
+          "loop": false,
+          "frame_size": 256,
+          "source_pack": "v2_256_derived",
+          "source_sheet": "assets/art/cast/boss_v3_foreman_sheet.png",
+          "source_sheet_sha256": "0f5d9a6d93fa11ea8b54ea7b07aee39475531c45764498c5df585366b00c32af",
+          "source_direction": "east",
+          "flip_h": false,
+          "scale": 1.0
+        },
+        "push": {
+          "path": "assets/art/cast/boss_v3_foreman_push.png",
+          "file": "boss_v3_foreman_push.png",
+          "frames": 9,
+          "speed": 12.0,
+          "loop": false,
+          "frame_size": 256,
+          "source_pack": "v2_256_derived",
+          "source_sheet": "assets/art/cast/boss_v3_foreman_sheet.png",
+          "source_sheet_sha256": "0f5d9a6d93fa11ea8b54ea7b07aee39475531c45764498c5df585366b00c32af",
+          "source_direction": "east",
+          "flip_h": false,
+          "scale": 1.0
+        }
+      }
+    },
+    "boss_v3_poplar": {
+      "number": 95,
+      "source_character": "EN-95 Poplar v2 256",
+      "source_direction": "east",
+      "source_flip_h": false,
+      "art_faces_right": true,
+      "frame_size": 256,
+      "scale": 1.0,
+      "sheet": "assets/art/cast/boss_v3_poplar_sheet.png",
+      "sources": {
+        "idle": "idle",
+        "walk": "walk",
+        "attack": "attack",
+        "hurt": "hurt",
+        "down": "down"
+      },
+      "animations": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "speed": 8.0,
+          "loop": true
+        },
+        "walk": {
+          "start": 8,
+          "frames": 8,
+          "speed": 10.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 16,
+          "frames": 8,
+          "speed": 14.0,
+          "loop": false
+        },
+        "hurt": {
+          "start": 24,
+          "frames": 8,
+          "speed": 12.0,
+          "loop": false
+        },
+        "down": {
+          "start": 32,
+          "frames": 8,
+          "speed": 10.0,
+          "loop": false
+        }
+      },
+      "independent_strips": {
+        "attack_2": {
+          "path": "assets/art/cast/boss_v3_poplar_attack_2.png",
+          "file": "boss_v3_poplar_attack_2.png",
+          "frames": 8,
+          "speed": 14.0,
+          "loop": false,
+          "frame_size": 256,
+          "source_pack": "v2_256_derived",
+          "source_sheet": "assets/art/cast/boss_v3_poplar_sheet.png",
+          "source_sheet_sha256": "510b813aef85a60302fcfb5047ec3ac6bdbf0327fdfcda8bb94b38522c0bcb7d",
+          "source_direction": "east",
+          "flip_h": false,
+          "scale": 1.0
+        },
+        "heavy": {
+          "path": "assets/art/cast/boss_v3_poplar_heavy.png",
+          "file": "boss_v3_poplar_heavy.png",
+          "frames": 9,
+          "speed": 12.0,
+          "loop": false,
+          "frame_size": 256,
+          "source_pack": "v2_256_derived",
+          "source_sheet": "assets/art/cast/boss_v3_poplar_sheet.png",
+          "source_sheet_sha256": "510b813aef85a60302fcfb5047ec3ac6bdbf0327fdfcda8bb94b38522c0bcb7d",
+          "source_direction": "east",
+          "flip_h": false,
+          "scale": 1.0
+        },
+        "push": {
+          "path": "assets/art/cast/boss_v3_poplar_push.png",
+          "file": "boss_v3_poplar_push.png",
+          "frames": 9,
+          "speed": 12.0,
+          "loop": false,
+          "frame_size": 256,
+          "source_pack": "v2_256_derived",
+          "source_sheet": "assets/art/cast/boss_v3_poplar_sheet.png",
+          "source_sheet_sha256": "510b813aef85a60302fcfb5047ec3ac6bdbf0327fdfcda8bb94b38522c0bcb7d",
+          "source_direction": "east",
+          "flip_h": false,
+          "scale": 1.0
+        }
+      }
+    },
+    "boss_v3_surgeon": {
+      "number": 97,
+      "source_character": "EN-97 Surgeon v2 256",
+      "source_direction": "east",
+      "source_flip_h": false,
+      "art_faces_right": true,
+      "frame_size": 256,
+      "scale": 1.0,
+      "sheet": "assets/art/cast/boss_v3_surgeon_sheet.png",
+      "sources": {
+        "idle": "idle",
+        "walk": "walk",
+        "attack": "attack",
+        "hurt": "hurt",
+        "down": "down"
+      },
+      "animations": {
+        "idle": {
+          "start": 0,
+          "frames": 8,
+          "speed": 8.0,
+          "loop": true
+        },
+        "walk": {
+          "start": 8,
+          "frames": 8,
+          "speed": 10.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 16,
+          "frames": 8,
+          "speed": 14.0,
+          "loop": false
+        },
+        "hurt": {
+          "start": 24,
+          "frames": 8,
+          "speed": 12.0,
+          "loop": false
+        },
+        "down": {
+          "start": 32,
+          "frames": 8,
+          "speed": 10.0,
+          "loop": false
+        }
+      },
+      "independent_strips": {
+        "attack_2": {
+          "path": "assets/art/cast/boss_v3_surgeon_attack_2.png",
+          "file": "boss_v3_surgeon_attack_2.png",
+          "frames": 9,
+          "speed": 14.0,
+          "loop": false,
+          "frame_size": 256,
+          "source_pack": "v2_256_derived",
+          "source_sheet": "assets/art/cast/boss_v3_surgeon_sheet.png",
+          "source_sheet_sha256": "3629acc6677199af35bd03b8b08f41b0eb74f4264ead817c1cd4ea108c531e9c",
+          "source_direction": "east",
+          "flip_h": false,
+          "scale": 1.0
+        },
+        "heavy": {
+          "path": "assets/art/cast/boss_v3_surgeon_heavy.png",
+          "file": "boss_v3_surgeon_heavy.png",
+          "frames": 6,
+          "speed": 12.0,
+          "loop": false,
+          "frame_size": 256,
+          "source_pack": "v2_256_derived",
+          "source_sheet": "assets/art/cast/boss_v3_surgeon_sheet.png",
+          "source_sheet_sha256": "3629acc6677199af35bd03b8b08f41b0eb74f4264ead817c1cd4ea108c531e9c",
+          "source_direction": "east",
+          "flip_h": false,
+          "scale": 1.0
+        },
+        "push": {
+          "path": "assets/art/cast/boss_v3_surgeon_push.png",
+          "file": "boss_v3_surgeon_push.png",
+          "frames": 7,
+          "speed": 12.0,
+          "loop": false,
+          "frame_size": 256,
+          "source_pack": "v2_256_derived",
+          "source_sheet": "assets/art/cast/boss_v3_surgeon_sheet.png",
+          "source_sheet_sha256": "3629acc6677199af35bd03b8b08f41b0eb74f4264ead817c1cd4ea108c531e9c",
+          "source_direction": "east",
+          "flip_h": false,
+          "scale": 1.0
+        }
+      }
+    },
+    "boss_v3_crystal": {
+      "number": 87,
+      "source_character": "水晶守卫机 87 号 (M5 Rework 256)",
+      "source_direction": "east",
+      "source_flip_h": false,
+      "art_faces_right": true,
+      "frame_size": 256,
+      "scale": 1.0,
+      "disable_static_rig": true,
+      "m5_animated": true,
+      "sheet": "assets/art/cast/boss_v3_crystal_sheet.png",
+      "animations": {
+        "idle": {
+          "start": 0,
+          "frames": 4,
+          "speed": 8.0,
+          "loop": true
+        },
+        "walk": {
+          "start": 4,
+          "frames": 8,
+          "speed": 10.0,
+          "loop": true
+        },
+        "attack": {
+          "start": 12,
+          "frames": 8,
+          "speed": 14.0,
+          "loop": false
+        },
+        "hurt": {
+          "start": 20,
+          "frames": 4,
+          "speed": 12.0,
+          "loop": false
+        },
+        "down": {
+          "start": 24,
+          "frames": 8,
+          "speed": 10.0,
+          "loop": false
+        }
+      },
+      "independent_strips": {
+        "attack_2": {
+          "path": "assets/art/cast/boss_v3_crystal_attack_2.png",
+          "file": "boss_v3_crystal_attack_2.png",
+          "frames": 8,
+          "speed": 14.0,
+          "loop": false,
+          "frame_size": 256,
+          "art_faces_right": true,
+          "scale": 1.0
+        },
+        "heavy": {
+          "path": "assets/art/cast/boss_v3_crystal_heavy.png",
+          "file": "boss_v3_crystal_heavy.png",
+          "frames": 8,
+          "speed": 12.0,
+          "loop": false,
+          "frame_size": 256,
+          "art_faces_right": true,
+          "scale": 1.0
+        },
+        "push": {
+          "path": "assets/art/cast/boss_v3_crystal_push.png",
+          "file": "boss_v3_crystal_push.png",
+          "frames": 8,
+          "speed": 12.0,
+          "loop": false,
+          "frame_size": 256,
+          "art_faces_right": true,
+          "scale": 1.0
+        }
+      }
+    }
+  }
+}

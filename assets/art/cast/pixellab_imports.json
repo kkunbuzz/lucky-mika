@@ -1,0 +1,212 @@
+{
+  "style": "pixellab-native-pixel",
+  "note": "B 方案：保留 PixelLab 原生暗色像素风，不套米卡 soft 色板。由 tools/import_pixellab_sheet.py 生成，勿手改。",
+  "original_41": "assets/art/cast/enemy_guard_sheet.png",
+  "frame_contract": {
+    "frames": 24,
+    "actions": {
+      "idle": 4,
+      "walk": 6,
+      "attack": 4,
+      "hurt": 3,
+      "down": 4,
+      "cast": 3
+    }
+  },
+  "entries": {
+    "boss_military": {
+      "number": 96,
+      "source_dir": "Desktop/85",
+      "source_sheet": "pixellab-Move-forward-and-attack--Been--1795868470880.png",
+      "cell": 256,
+      "scale": 4,
+      "sheet": "assets/art/cast/boss_military_sheet.png",
+      "source_slots": [
+        1,
+        2,
+        3,
+        17,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        19,
+        20,
+        6,
+        6,
+        21,
+        22,
+        21,
+        11,
+        12,
+        14,
+        15,
+        8,
+        9,
+        10
+      ],
+      "knockback": {
+        "file": "assets/art/cast/boss_military_knockback.png",
+        "source_slots": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "frames": 7,
+        "note": "被击飞 -> 落下 -> 爬起，独立条带；不进 idle/walk/attack/hurt/cast 槽。"
+      }
+    },
+    "boss_tv": {
+      "number": 88,
+      "source_dir": "Desktop/41",
+      "source_sheet": "pixellab-Turn-to-the-right-Move-forward-1795870938021.png",
+      "cell": 256,
+      "scale": 4,
+      "sheet": "assets/art/cast/boss_tv_sheet.png",
+      "source_slots": [
+        1,
+        2,
+        3,
+        18,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        9,
+        11,
+        11,
+        12,
+        13,
+        24,
+        25,
+        10,
+        19,
+        20
+      ],
+      "knockback": {
+        "file": "assets/art/cast/boss_tv_knockback.png",
+        "source_slots": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "frames": 8,
+        "note": "被击飞 -> 落下 -> 爬起，独立条带；不进 idle/walk/attack/hurt/cast 槽。"
+      }
+    },
+    "boss_police": {
+      "number": 91,
+      "source_dir": "Desktop/91",
+      "source_sheet": "pixellab-Move-forward-and-attack--Been--1795869340576.png",
+      "cell": 256,
+      "scale": 4,
+      "sheet": "assets/art/cast/boss_police_sheet.png",
+      "source_slots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        10,
+        5,
+        7,
+        10,
+        6,
+        8,
+        18,
+        19,
+        9,
+        10,
+        11,
+        20,
+        21,
+        23,
+        25,
+        17,
+        18,
+        19
+      ],
+      "knockback": {
+        "file": "assets/art/cast/boss_police_knockback.png",
+        "source_slots": [
+          20,
+          21,
+          22,
+          23,
+          25,
+          16,
+          17
+        ],
+        "frames": 7,
+        "note": "被击飞 -> 落下 -> 爬起，独立条带；不进 idle/walk/attack/hurt/cast 槽。"
+      }
+    },
+    "boss_elite": {
+      "number": 66,
+      "source_dir": "Desktop/66",
+      "source_sheet": "pixellab-Turn-to-the-right-Move-forward-1795872110153.png",
+      "cell": 256,
+      "scale": 4,
+      "sheet": "assets/art/cast/boss_elite_sheet.png",
+      "source_slots": [
+        1,
+        2,
+        3,
+        18,
+        4,
+        19,
+        20,
+        4,
+        19,
+        20,
+        5,
+        6,
+        7,
+        8,
+        9,
+        9,
+        9,
+        10,
+        11,
+        13,
+        25,
+        5,
+        6,
+        7
+      ],
+      "knockback": {
+        "file": "assets/art/cast/boss_elite_knockback.png",
+        "source_slots": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "frames": 8,
+        "note": "被击飞 -> 落下 -> 爬起，独立条带；不进 idle/walk/attack/hurt/cast 槽。"
+      }
+    }
+  }
+}

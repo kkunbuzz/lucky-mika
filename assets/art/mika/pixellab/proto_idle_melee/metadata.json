@@ -1,0 +1,36 @@
+{
+  "group_id": "96ba8aca-ff83-4938-808f-79cbbd509d15",
+  "states": [
+    {
+      "character": {
+        "id": "36a33559-f358-45d5-ad66-0f2caa91f225",
+        "name": "Idle",
+        "prompt": "Chibi girl, about 2.5 heads tall, soft pastel pixel-art style. Pink low twin-tails with mint-green gradient tips curling outward, yellow-green hair ties, two thin pink side braids, and a mint-outlined pink heart clip on her left bangs. Mint-green knitted cat-ear beanie with a pink bow patch on the left side and a curly pink ribbon at the top-left seam. Green eyes, calm expression, black over-ear headphones with a mic boom from her left cheek. Cream oversized hoodie, khaki kangaroo pocket, black sailor collar with double mint-green trim, pink chest bow, pink heart patch on her left sleeve. Black pleated skirt with a mint-green hem line. Right leg: black over-knee sock with a pink thigh garter. Left leg: pink-and-white striped knee sock with a pink heart knee patch. Black combat boots, mint-green laces. Flat colors, same-color dark outlines, no anti-aliasing, 32-color palette.",
+        "size": {
+          "width": 256,
+          "height": 256
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "low top-down",
+        "created_at": "2026-11-29T12:53:53.561184+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "Idle/rotations/south.png",
+          "south-east": "Idle/rotations/south-east.png",
+          "east": "Idle/rotations/east.png",
+          "north-east": "Idle/rotations/north-east.png",
+          "north": "Idle/rotations/north.png",
+          "north-west": "Idle/rotations/north-west.png",
+          "west": "Idle/rotations/west.png",
+          "south-west": "Idle/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-11-29T12:56:57.599755"
+}

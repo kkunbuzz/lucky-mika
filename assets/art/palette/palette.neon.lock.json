@@ -1,0 +1,143 @@
+{
+  "name": "lucky-mika-neon",
+  "version": 1,
+  "outline": "#04060C",
+  "note": "全局锁定色板。所有角色/敌人/武器/子弹/VFX 最终都映射到这里。",
+  "colors": [
+    {
+      "name": "ink",
+      "hex": "#04060C",
+      "use": "描边与最深阴影"
+    },
+    {
+      "name": "void",
+      "hex": "#0A0F1E",
+      "use": "深海军蓝底色"
+    },
+    {
+      "name": "panel",
+      "hex": "#141E36",
+      "use": "面板底"
+    },
+    {
+      "name": "steel",
+      "hex": "#25355A",
+      "use": "钢蓝暗部"
+    },
+    {
+      "name": "steel_lt",
+      "hex": "#3D5480",
+      "use": "钢蓝中间调"
+    },
+    {
+      "name": "slate",
+      "hex": "#6E86AD",
+      "use": "灰蓝中间调"
+    },
+    {
+      "name": "mist",
+      "hex": "#A9BCD6",
+      "use": "雾白蓝中间调"
+    },
+    {
+      "name": "paper",
+      "hex": "#EEF4FF",
+      "use": "纯白高光"
+    },
+    {
+      "name": "cyan_d",
+      "hex": "#06384A",
+      "use": "青暗"
+    },
+    {
+      "name": "cyan_m",
+      "hex": "#127F9B",
+      "use": "青中间调"
+    },
+    {
+      "name": "cyan",
+      "hex": "#39E0FF",
+      "use": "主强调色（青）"
+    },
+    {
+      "name": "cyan_lt",
+      "hex": "#A6F2FF",
+      "use": "青高光"
+    },
+    {
+      "name": "mag_d",
+      "hex": "#47092A",
+      "use": "品红暗"
+    },
+    {
+      "name": "mag_m",
+      "hex": "#A81E56",
+      "use": "品红中间调"
+    },
+    {
+      "name": "mag",
+      "hex": "#FF3D8A",
+      "use": "危险色（品红）"
+    },
+    {
+      "name": "mag_lt",
+      "hex": "#FFA8CD",
+      "use": "品红高光"
+    },
+    {
+      "name": "yel_d",
+      "hex": "#553109",
+      "use": "黄暗"
+    },
+    {
+      "name": "yel_m",
+      "hex": "#B87C16",
+      "use": "黄中间调"
+    },
+    {
+      "name": "yel",
+      "hex": "#FFC53D",
+      "use": "奖励色（暖黄）"
+    },
+    {
+      "name": "yel_lt",
+      "hex": "#FFE9A6",
+      "use": "黄高光"
+    },
+    {
+      "name": "grn_d",
+      "hex": "#06382C",
+      "use": "绿暗"
+    },
+    {
+      "name": "grn_m",
+      "hex": "#158460",
+      "use": "绿中间调"
+    },
+    {
+      "name": "grn",
+      "hex": "#3FD79E",
+      "use": "成功色"
+    },
+    {
+      "name": "mint",
+      "hex": "#8FEBC8",
+      "use": "治愈 / 99 号外壳"
+    },
+    {
+      "name": "skin_d",
+      "hex": "#7A4632",
+      "use": "肤色暗"
+    },
+    {
+      "name": "skin_m",
+      "hex": "#C48056",
+      "use": "肤色中间调"
+    },
+    {
+      "name": "skin",
+      "hex": "#F0BE95",
+      "use": "肤色亮"
+    }
+  ]
+}

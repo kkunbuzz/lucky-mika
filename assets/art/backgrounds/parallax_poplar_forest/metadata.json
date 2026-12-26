@@ -1,0 +1,25 @@
+{
+  "elementId": "1795967734037-rm7uohi8iwa",
+  "elementName": "视差场景",
+  "sourceJobId": null,
+  "layers": [
+    {
+      "layerKey": "background",
+      "fileName": "background.png",
+      "url": "https://media.meowa.ai/public/workflows/hd_side_scrolling_map_gen/prefabs/poplar_forest/v1/background.png",
+      "prompt": "Layered distant desert dunes, faint ink-wash mountain silhouettes, sparse far-off tree outlines, and a vast pale ink-wash sky."
+    },
+    {
+      "layerKey": "midground",
+      "fileName": "midground.png",
+      "url": "https://media.meowa.ai/public/workflows/hd_side_scrolling_map_gen/prefabs/poplar_forest/v1/midground.png",
+      "prompt": "胡杨林场景，成片错落的胡杨树，枯死的扭曲树干，散落的干枯枝叶，以及低矮的沙丘。画面下方应保持普通地表，不要堆太多装饰。"
+    },
+    {
+      "layerKey": "foreground",
+      "fileName": "foreground.png",
+      "url": "https://media.meowa.ai/public/workflows/hd_side_scrolling_map_gen/prefabs/poplar_forest/v1/foreground.png",
+      "prompt": "干燥沙土地面，散落着枯枝落叶、少量胡杨根系和细碎石块。"
+    }
+  ]
+}

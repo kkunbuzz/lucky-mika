@@ -1,0 +1,23 @@
+{
+  "texture": "fx_charge_gather_player.png",
+  "cell_w": 144,
+  "cell_h": 88,
+  "frames": 12,
+  "fps": 30,
+  "loop": false,
+  "anchor": {
+    "x": 72.0,
+    "y": 62.0
+  },
+  "columns": 6,
+  "z_band": "move_arc",
+  "variant": "player",
+  "alpha_binary": true,
+  "palette_locked": "assets/art/palette/palette.soft.lock.json",
+  "source": "project:tools/build_brawler_vfx.py (Route-A soft-vector brawler VFX)",
+  "source_license": "project",
+  "content_frames": [
+    0,
+    11
+  ]
+}

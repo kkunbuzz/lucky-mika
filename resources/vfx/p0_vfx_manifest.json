@@ -1,0 +1,1415 @@
+{
+  "version": "step2-phase-b-2026-12-04",
+  "clock": {
+    "world": "battle_step",
+    "hud": "real_time",
+    "active_cap": 80,
+    "hit_coalesce_seconds": 0.08
+  },
+  "palette": {
+    "player_primary": "#6AE1CC",
+    "player_secondary": "#50C4B0",
+    "player_dark": "#294B48",
+    "player_pale": "#9DD8C9",
+    "enemy_primary": "#FB4F83",
+    "enemy_secondary": "#CD3C63",
+    "enemy_dark": "#723D4C",
+    "warning": "#CD3C63",
+    "heal_primary": "#80EB2E",
+    "heal_secondary": "#DCFA63",
+    "shield_player": "#6AE1CC",
+    "shield_enemy": "#FA7DA2",
+    "ink": "#0D0C0E",
+    "cream": "#FFF9EA"
+  },
+  "cues": {
+    "muzzle.player": {
+      "tier": 1,
+      "duration": 0.16,
+      "particles": 8,
+      "shape": "short_arc",
+      "variant": "player",
+      "layer": "world"
+    },
+    "muzzle.enemy": {
+      "tier": 1,
+      "duration": 0.16,
+      "particles": 8,
+      "shape": "jagged_flash",
+      "variant": "enemy",
+      "layer": "world"
+    },
+    "projectile.player": {
+      "tier": 1,
+      "duration": 0.0,
+      "particles": 0,
+      "shape": "round_drop",
+      "variant": "player",
+      "layer": "world"
+    },
+    "projectile.enemy": {
+      "tier": 1,
+      "duration": 0.0,
+      "particles": 0,
+      "shape": "sharp_diamond",
+      "variant": "enemy",
+      "layer": "world"
+    },
+    "impact.light.player": {
+      "tier": 1,
+      "duration": 0.24,
+      "particles": 8,
+      "shape": "round_spark",
+      "variant": "player",
+      "layer": "world"
+    },
+    "impact.light.enemy": {
+      "tier": 1,
+      "duration": 0.24,
+      "particles": 8,
+      "shape": "jagged_spark",
+      "variant": "enemy",
+      "layer": "world"
+    },
+    "impact.heavy.player": {
+      "tier": 2,
+      "duration": 0.34,
+      "particles": 16,
+      "shape": "heavy_ring",
+      "variant": "player",
+      "layer": "world"
+    },
+    "impact.heavy.enemy": {
+      "tier": 2,
+      "duration": 0.34,
+      "particles": 16,
+      "shape": "heavy_ring",
+      "variant": "enemy",
+      "layer": "world"
+    },
+    "explosion.enemy": {
+      "tier": 3,
+      "duration": 0.48,
+      "particles": 28,
+      "shape": "ground_blast",
+      "variant": "enemy",
+      "layer": "world"
+    },
+    "warning.strong": {
+      "tier": 1,
+      "duration": 0.72,
+      "particles": 0,
+      "shape": "melee_wedge",
+      "variant": "warning",
+      "layer": "world"
+    },
+    "warning.barrage": {
+      "tier": 1,
+      "duration": 0.55,
+      "particles": 0,
+      "shape": "fan_trajectory",
+      "variant": "warning",
+      "layer": "world"
+    },
+    "warning.artillery": {
+      "tier": 1,
+      "duration": 1.15,
+      "particles": 0,
+      "shape": "ground_circle",
+      "variant": "warning",
+      "layer": "world"
+    },
+    "shield.gain.player": {
+      "tier": 1,
+      "duration": 0.36,
+      "particles": 10,
+      "shape": "shield_bloom",
+      "variant": "player",
+      "layer": "world"
+    },
+    "shield.gain.enemy": {
+      "tier": 1,
+      "duration": 0.36,
+      "particles": 10,
+      "shape": "shield_bloom",
+      "variant": "enemy",
+      "layer": "world"
+    },
+    "shield.absorb.player": {
+      "tier": 1,
+      "duration": 0.24,
+      "particles": 8,
+      "shape": "shield_ripple",
+      "variant": "player",
+      "layer": "world"
+    },
+    "shield.absorb.enemy": {
+      "tier": 1,
+      "duration": 0.24,
+      "particles": 8,
+      "shape": "shield_ripple",
+      "variant": "enemy",
+      "layer": "world"
+    },
+    "shield.break.player": {
+      "tier": 2,
+      "duration": 0.34,
+      "particles": 16,
+      "shape": "shield_shatter",
+      "variant": "player",
+      "layer": "world"
+    },
+    "shield.break.enemy": {
+      "tier": 2,
+      "duration": 0.34,
+      "particles": 16,
+      "shape": "shield_shatter",
+      "variant": "enemy",
+      "layer": "world"
+    },
+    "shield.aura.player": {
+      "tier": 1,
+      "duration": -1,
+      "particles": 0,
+      "shape": "persistent_ellipse",
+      "variant": "player",
+      "layer": "world"
+    },
+    "shield.aura.enemy": {
+      "tier": 1,
+      "duration": -1,
+      "particles": 0,
+      "shape": "persistent_ellipse",
+      "variant": "enemy",
+      "layer": "world"
+    },
+    "shield.critical.player": {
+      "tier": 1,
+      "duration": 0.28,
+      "particles": 6,
+      "shape": "shield_crack",
+      "variant": "player",
+      "layer": "world"
+    },
+    "shield.critical.enemy": {
+      "tier": 1,
+      "duration": 0.28,
+      "particles": 6,
+      "shape": "shield_crack",
+      "variant": "enemy",
+      "layer": "world"
+    },
+    "heal.beam": {
+      "tier": 1,
+      "duration": 0.48,
+      "particles": 8,
+      "shape": "soft_beam",
+      "variant": "heal",
+      "layer": "world"
+    },
+    "heal.bloom": {
+      "tier": 1,
+      "duration": 0.36,
+      "particles": 10,
+      "shape": "heal_bloom",
+      "variant": "heal",
+      "layer": "world"
+    },
+    "summon.portal.enemy": {
+      "tier": 2,
+      "duration": 0.6,
+      "particles": 12,
+      "shape": "portal_rings",
+      "variant": "enemy",
+      "layer": "world"
+    },
+    "melee.light": {
+      "tier": 1,
+      "duration": 0.2,
+      "particles": 6,
+      "shape": "short_arc",
+      "variant": "player",
+      "layer": "world"
+    },
+    "melee.heavy": {
+      "tier": 2,
+      "duration": 0.32,
+      "particles": 16,
+      "shape": "long_arc",
+      "variant": "player",
+      "layer": "world"
+    },
+    "melee.air": {
+      "tier": 1,
+      "duration": 0.26,
+      "particles": 8,
+      "shape": "overhead_arc",
+      "variant": "player",
+      "layer": "world"
+    },
+    "melee.dash": {
+      "tier": 2,
+      "duration": 0.3,
+      "particles": 12,
+      "shape": "dash_slash",
+      "variant": "player",
+      "layer": "world"
+    },
+    "charge.gather": {
+      "tier": 1,
+      "duration": 0.32,
+      "particles": 8,
+      "shape": "gather_burst",
+      "variant": "player",
+      "layer": "world"
+    },
+    "charge.release": {
+      "tier": 3,
+      "duration": 0.55,
+      "particles": 24,
+      "shape": "wide_wave",
+      "variant": "player",
+      "layer": "world"
+    },
+    "dash.afterimage": {
+      "tier": 1,
+      "duration": 0.24,
+      "particles": 0,
+      "shape": "afterimage",
+      "variant": "player",
+      "layer": "world"
+    },
+    "jump.land": {
+      "tier": 1,
+      "duration": 0.18,
+      "particles": 6,
+      "shape": "ground_dust",
+      "variant": "neutral",
+      "layer": "world"
+    },
+    "follow.lock": {
+      "tier": 1,
+      "duration": 0.3,
+      "particles": 0,
+      "shape": "target_reticle",
+      "variant": "player",
+      "layer": "world"
+    },
+    "phase.change": {
+      "tier": 3,
+      "duration": 0.65,
+      "particles": 28,
+      "shape": "phase_burst",
+      "variant": "enemy",
+      "layer": "world"
+    },
+    "hud.shield": {
+      "tier": 1,
+      "duration": 0.32,
+      "particles": 0,
+      "shape": "hud_shield_pulse",
+      "variant": "player",
+      "layer": "hud"
+    },
+    "hud.heal": {
+      "tier": 1,
+      "duration": 0.32,
+      "particles": 0,
+      "shape": "hud_heal_pulse",
+      "variant": "heal",
+      "layer": "hud"
+    },
+    "move.start.light": {
+      "tier": 1,
+      "duration": 0.16,
+      "particles": 5,
+      "shape": "ground_dust",
+      "variant": "player",
+      "layer": "world"
+    },
+    "move.start.air": {
+      "tier": 1,
+      "duration": 0.14,
+      "particles": 4,
+      "shape": "air_step",
+      "variant": "player",
+      "layer": "world"
+    },
+    "melee.arc.light": {
+      "tier": 1,
+      "duration": 0.18,
+      "particles": 4,
+      "shape": "crescent_light",
+      "variant": "player",
+      "layer": "world"
+    },
+    "melee.arc.light2": {
+      "tier": 1,
+      "duration": 0.2,
+      "particles": 5,
+      "shape": "crescent_wide",
+      "variant": "player",
+      "layer": "world"
+    },
+    "melee.arc.cross": {
+      "tier": 1,
+      "duration": 0.18,
+      "particles": 5,
+      "shape": "crescent_cross",
+      "variant": "player",
+      "layer": "world"
+    },
+    "melee.arc.heavy": {
+      "tier": 2,
+      "duration": 0.3,
+      "particles": 8,
+      "shape": "crescent_heavy",
+      "variant": "player",
+      "layer": "world"
+    },
+    "melee.arc.spin": {
+      "tier": 2,
+      "duration": 0.34,
+      "particles": 10,
+      "shape": "ring_slash",
+      "variant": "player",
+      "layer": "world"
+    },
+    "melee.arc.upper": {
+      "tier": 2,
+      "duration": 0.3,
+      "particles": 8,
+      "shape": "rising_crescent",
+      "variant": "player",
+      "layer": "world"
+    },
+    "melee.arc.upper.heavy": {
+      "tier": 2,
+      "duration": 0.42,
+      "particles": 12,
+      "shape": "rising_crescent_heavy",
+      "variant": "player",
+      "layer": "world"
+    },
+    "melee.arc.air_down": {
+      "tier": 2,
+      "duration": 0.28,
+      "particles": 8,
+      "shape": "downward_crescent",
+      "variant": "player",
+      "layer": "world"
+    },
+    "melee.arc.finish": {
+      "tier": 3,
+      "duration": 0.44,
+      "particles": 16,
+      "shape": "finisher_crescent",
+      "variant": "player",
+      "layer": "world"
+    },
+    "impact.finisher.player": {
+      "tier": 3,
+      "duration": 0.52,
+      "particles": 20,
+      "shape": "finisher_burst",
+      "variant": "player",
+      "layer": "world"
+    },
+    "trail.air.player": {
+      "tier": 1,
+      "duration": 0.26,
+      "particles": 0,
+      "shape": "air_trail",
+      "variant": "player",
+      "layer": "world"
+    },
+    "move.ground_ring.small": {
+      "tier": 1,
+      "duration": 0.3,
+      "particles": 0,
+      "shape": "ground_ring_small",
+      "variant": "player",
+      "layer": "world"
+    },
+    "move.ground_ring.medium": {
+      "tier": 2,
+      "duration": 0.34,
+      "particles": 0,
+      "shape": "ground_ring_medium",
+      "variant": "player",
+      "layer": "world"
+    },
+    "move.ground_ring.large": {
+      "tier": 3,
+      "duration": 0.42,
+      "particles": 0,
+      "shape": "ground_ring_large",
+      "variant": "player",
+      "layer": "world"
+    },
+    "perfect.dodge.player": {
+      "tier": 2,
+      "duration": 0.42,
+      "particles": 8,
+      "shape": "dodge_ring",
+      "variant": "player",
+      "layer": "world"
+    },
+    "boss.phase.ring": {
+      "tier": 3,
+      "duration": 0.5,
+      "particles": 0,
+      "shape": "ground_ring_enemy",
+      "variant": "enemy",
+      "layer": "world"
+    },
+    "boss99.phase": {
+      "tier": 3,
+      "duration": 0.7,
+      "particles": 30,
+      "shape": "phase_burst_99",
+      "variant": "enemy",
+      "layer": "world"
+    },
+    "boss.death": {
+      "tier": 3,
+      "duration": 0.85,
+      "particles": 30,
+      "shape": "boss_death",
+      "variant": "enemy",
+      "layer": "world"
+    },
+    "boss99.death": {
+      "tier": 3,
+      "duration": 1.0,
+      "particles": 36,
+      "shape": "boss_death_99",
+      "variant": "enemy",
+      "layer": "world"
+    },
+    "boss.death.ring": {
+      "tier": 3,
+      "duration": 0.55,
+      "particles": 0,
+      "shape": "ground_ring_enemy",
+      "variant": "enemy",
+      "layer": "world"
+    },
+    "boss99.a.arc": {
+      "tier": 1,
+      "duration": 0.24,
+      "particles": 8,
+      "shape": "origami_arc",
+      "variant": "enemy",
+      "layer": "world"
+    },
+    "boss99.a.heavy": {
+      "tier": 2,
+      "duration": 0.34,
+      "particles": 18,
+      "shape": "origami_shock_cone",
+      "variant": "enemy",
+      "layer": "world"
+    },
+    "boss99.a.pulse": {
+      "tier": 2,
+      "duration": 0.42,
+      "particles": 12,
+      "shape": "pulse_portal_rings",
+      "variant": "enemy",
+      "layer": "world"
+    },
+    "boss99.b.claw": {
+      "tier": 1,
+      "duration": 0.24,
+      "particles": 10,
+      "shape": "jagged_claw_arc",
+      "variant": "enemy",
+      "layer": "world"
+    },
+    "boss99.b.slam": {
+      "tier": 3,
+      "duration": 0.4,
+      "particles": 24,
+      "shape": "overload_dome",
+      "variant": "enemy",
+      "layer": "world"
+    },
+    "boss99.core.charge": {
+      "tier": 2,
+      "duration": 0.48,
+      "particles": 14,
+      "shape": "core_vortex",
+      "variant": "enemy",
+      "layer": "world"
+    },
+    "boss99.shell.crack": {
+      "tier": 3,
+      "duration": 0.36,
+      "particles": 26,
+      "shape": "shell_shatter",
+      "variant": "enemy",
+      "layer": "world"
+    },
+    "hero.knockdown.slam": {
+      "tier": 2,
+      "duration": 0.3,
+      "particles": 10,
+      "shape": "ground_ring_medium",
+      "variant": "player",
+      "layer": "world"
+    },
+    "hero.defeat.burst": {
+      "tier": 3,
+      "duration": 0.38,
+      "particles": 22,
+      "shape": "heavy_ring",
+      "variant": "enemy",
+      "layer": "world"
+    }
+  },
+  "move_vfx": {
+    "mika_attack_1": {
+      "hit_cue": "impact.light.player",
+      "tier": 1,
+      "startup_cue": "move.start.light",
+      "active_cue": "melee.arc.light",
+      "active_offset": [
+        54,
+        -86
+      ],
+      "active_scale": 0.95,
+      "active_rotation": 0.0
+    },
+    "mika_attack_2": {
+      "hit_cue": "impact.light.player",
+      "tier": 1,
+      "startup_cue": "move.start.light",
+      "active_cue": "melee.arc.light2",
+      "active_offset": [
+        58,
+        -90
+      ],
+      "active_scale": 0.96,
+      "active_rotation": -0.04
+    },
+    "mika_attack_3": {
+      "startup_cue": "charge.gather",
+      "active_cue": "melee.arc.upper",
+      "hit_cue": "impact.heavy.player",
+      "tier": 2,
+      "startup_offset": [
+        0,
+        -6
+      ],
+      "startup_scale": 0.45,
+      "startup_z": 9,
+      "active_offset": [
+        56,
+        -42
+      ],
+      "active_scale": 0.96,
+      "active_rotation": 0.0,
+      "hit_ring": "small",
+      "hit_air_trail": true
+    },
+    "mika_swoop_kick": {
+      "startup_cue": "move.start.air",
+      "active_cue": "melee.arc.air_down",
+      "hit_cue": "impact.heavy.player",
+      "tier": 1,
+      "active_offset": [
+        62,
+        -80
+      ],
+      "active_scale": 0.92,
+      "active_rotation": 0.45,
+      "hit_air_trail": true
+    },
+    "mika_aerial": {
+      "startup_cue": "move.start.air",
+      "active_cues": [
+        "melee.arc.light",
+        "melee.arc.light2",
+        "melee.arc.finish"
+      ],
+      "hit_cue": "impact.light.player",
+      "tier": 1,
+      "active_offsets": [
+        [
+          72,
+          -88
+        ],
+        [
+          76,
+          -82
+        ],
+        [
+          68,
+          -86
+        ]
+      ],
+      "active_scales": [
+        0.92,
+        0.96,
+        1.02
+      ],
+      "active_rotations": [
+        -0.15,
+        0.15,
+        0.92
+      ],
+      "finisher_ring": "large"
+    },
+    "mika_cross_punch_b": {
+      "hit_cue": "impact.heavy.player",
+      "tier": 2,
+      "startup_cue": "move.start.light",
+      "active_cue": "melee.arc.heavy",
+      "active_offset": [
+        62,
+        -80
+      ],
+      "active_scale": 0.66,
+      "active_rotation": 0.04
+    },
+    "mika_high_kick": {
+      "hit_cue": "impact.light.player",
+      "tier": 1,
+      "startup_cue": "move.start.light",
+      "active_cue": "melee.arc.light2",
+      "active_offset": [
+        60,
+        -92
+      ],
+      "active_scale": 0.92,
+      "active_rotation": -0.58
+    },
+    "mika_roundhouse_kick": {
+      "startup_cue": "move.start.light",
+      "active_cue": "melee.arc.spin",
+      "hit_cue": "impact.heavy.player",
+      "tier": 2,
+      "active_offset": [
+        44,
+        -74
+      ],
+      "active_scale": 0.95,
+      "active_rotation": 0.0,
+      "hit_ring": "medium"
+    },
+    "mika_surprise_uppercut": {
+      "startup_cue": "move.start.light",
+      "active_cue": "melee.arc.upper.heavy",
+      "hit_cue": "impact.heavy.player",
+      "tier": 2,
+      "active_offset": [
+        56,
+        -74
+      ],
+      "active_scale": 0.94,
+      "active_rotation": 0.0
+    },
+    "mika_dash_slash": {
+      "startup_cue": "dash.afterimage",
+      "active_cue": "melee.arc.heavy",
+      "hit_cue": "impact.heavy.player",
+      "tier": 2,
+      "startup_offset": [
+        -24,
+        -64
+      ],
+      "startup_scale": 0.85,
+      "active_offset": [
+        62,
+        -82
+      ],
+      "active_scale": 0.68,
+      "active_rotation": 0.0
+    },
+    "mika_heavy": {
+      "startup_cue": "charge.gather",
+      "active_cue": "melee.arc.upper.heavy",
+      "hit_cue": "impact.heavy.player",
+      "tier": 2,
+      "startup_offset": [
+        0,
+        -6
+      ],
+      "startup_scale": 0.42,
+      "startup_z": 9,
+      "active_offset": [
+        58,
+        -76
+      ],
+      "active_scale": 0.58,
+      "active_rotation": 0.0,
+      "hit_air_trail": false
+    }
+  },
+  "enemy_vfx": {
+    "enemy_scout": {
+      "role_cue": "melee.light",
+      "hit_cue": "impact.light.enemy",
+      "death_cue": "impact.heavy.enemy"
+    },
+    "enemy_worker": {
+      "role_cue": "melee.light",
+      "hit_cue": "impact.light.enemy",
+      "death_cue": "impact.heavy.enemy"
+    },
+    "enemy_guard": {
+      "role_cue": "melee.heavy",
+      "hit_cue": "impact.heavy.enemy",
+      "death_cue": "impact.heavy.enemy"
+    },
+    "enemy_gunner": {
+      "role_cue": "muzzle.enemy",
+      "projectile_cue": "projectile.enemy",
+      "hit_cue": "impact.light.enemy"
+    },
+    "enemy_mortar": {
+      "role_cue": "warning.artillery",
+      "projectile_cue": "projectile.enemy",
+      "hit_cue": "explosion.enemy"
+    },
+    "boss_v3_crystal": {
+      "ability": "shield",
+      "role_cue": "melee.heavy",
+      "hit_cue": "impact.heavy.enemy"
+    },
+    "boss_lilliput_spider": {
+      "ability": "",
+      "role_cue": "melee.heavy",
+      "hit_cue": "impact.heavy.enemy"
+    },
+    "boss_v3_foreman": {
+      "ability": "summon",
+      "role_cue": "melee.heavy",
+      "hit_cue": "impact.heavy.enemy"
+    },
+    "boss_v3_poplar": {
+      "ability": "barrage",
+      "role_cue": "warning.barrage",
+      "projectile_cue": "projectile.enemy",
+      "hit_cue": "impact.heavy.enemy"
+    },
+    "boss_v3_surgeon": {
+      "ability": "heal",
+      "role_cue": "melee.heavy",
+      "hit_cue": "impact.heavy.enemy"
+    },
+    "boss99_p1": {
+      "ability": "summon",
+      "role_cue": "melee.heavy",
+      "hit_cue": "impact.heavy.enemy",
+      "phase_cue": "phase.change"
+    },
+    "boss99_p2": {
+      "ability": "barrage",
+      "role_cue": "warning.barrage",
+      "projectile_cue": "projectile.enemy",
+      "hit_cue": "impact.heavy.enemy",
+      "phase_cue": "phase.change"
+    }
+  },
+  "ability_vfx": {
+    "summon": {
+      "warning_cue": "summon.portal.enemy",
+      "lead_seconds": 0.45
+    },
+    "heal": {
+      "warning_cue": "heal.beam",
+      "lead_seconds": 0.0
+    },
+    "shield": {
+      "warning_cue": "shield.gain.enemy",
+      "lead_seconds": 0.0
+    },
+    "barrage": {
+      "warning_cue": "warning.barrage",
+      "lead_seconds": 0.55
+    }
+  },
+  "projectile_profiles": {
+    "player": {
+      "cue": "projectile.player",
+      "shape": "round_drop",
+      "color": "#6AE1CC",
+      "dark": "#294B48",
+      "trail": "smooth_arc",
+      "asset_id": "fx_orb_player",
+      "render_scale": 1.20
+    },
+    "enemy": {
+      "cue": "projectile.enemy",
+      "shape": "sharp_diamond",
+      "color": "#FB4F83",
+      "dark": "#723D4C",
+      "trail": "jagged_short",
+      "asset_id": "fx_orb_enemy",
+      "render_scale": 0.52
+    }
+  },
+  "cue_sheets": {
+    "muzzle.player": {
+      "asset_id": "fx_muzzle_player",
+      "render_scale": 0.72,
+      "start_frame": 0,
+      "trim_frames": 7,
+      "fps_scale": 1.3
+    },
+    "muzzle.enemy": {
+      "asset_id": "fx_muzzle_enemy",
+      "render_scale": 0.68,
+      "start_frame": 0,
+      "trim_frames": 7,
+      "fps_scale": 1.3
+    },
+    "impact.light.player": {
+      "asset_id": "fx_impact_light_player",
+      "render_scale": 0.94,
+      "start_frame": 0,
+      "trim_frames": 8,
+      "fps_scale": 1.15
+    },
+    "impact.light.enemy": {
+      "asset_id": "fx_impact_light_enemy",
+      "render_scale": 0.78,
+      "start_frame": 0,
+      "trim_frames": 8,
+      "fps_scale": 1.15
+    },
+    "impact.heavy.player": {
+      "asset_id": "fx_impact_heavy_player",
+      "render_scale": 0.74,
+      "start_frame": 0,
+      "trim_frames": 9,
+      "fps_scale": 1.10
+    },
+    "impact.heavy.enemy": {
+      "asset_id": "fx_impact_heavy_enemy",
+      "render_scale": 0.78,
+      "start_frame": 0,
+      "trim_frames": 9,
+      "fps_scale": 1.10
+    },
+    "explosion.enemy": {
+      "asset_id": "fx_explosion_enemy",
+      "render_scale": 0.82,
+      "start_frame": 0,
+      "trim_frames": 12,
+      "fps_scale": 1.15
+    },
+    "shield.gain.player": {
+      "asset_id": "fx_aura_shield_player",
+      "render_scale": 0.72
+    },
+    "shield.gain.enemy": {
+      "asset_id": "fx_aura_shield_enemy",
+      "render_scale": 0.84
+    },
+    "shield.absorb.player": {
+      "asset_id": "fx_aura_shield_player",
+      "render_scale": 0.72
+    },
+    "shield.absorb.enemy": {
+      "asset_id": "fx_aura_shield_enemy",
+      "render_scale": 0.84
+    },
+    "shield.break.player": {
+      "asset_id": "fx_aura_shield_player",
+      "render_scale": 0.84
+    },
+    "shield.break.enemy": {
+      "asset_id": "fx_aura_shield_enemy",
+      "render_scale": 0.94
+    },
+    "shield.aura.player": {
+      "asset_id": "fx_aura_shield_player",
+      "render_scale": 0.72
+    },
+    "shield.aura.enemy": {
+      "asset_id": "fx_aura_shield_enemy",
+      "render_scale": 0.84
+    },
+    "heal.beam": {
+      "asset_id": "fx_beam_heal",
+      "render_scale": 0.76
+    },
+    "heal.bloom": {
+      "asset_id": "fx_beam_heal",
+      "render_scale": 0.58
+    },
+    "summon.portal.enemy": {
+      "asset_id": "fx_portal_enemy",
+      "render_scale": 0.74
+    },
+    "melee.arc.light": {
+      "asset_id": "fx_arc_light_player",
+      "render_scale": 0.96,
+      "start_frame": 0,
+      "trim_frames": 10,
+      "fps_scale": 1.15
+    },
+    "melee.arc.light2": {
+      "asset_id": "fx_arc_light_player",
+      "render_scale": 1.02,
+      "start_frame": 0,
+      "trim_frames": 10,
+      "fps_scale": 1.15
+    },
+    "melee.arc.cross": {
+      "asset_id": "fx_arc_light_player",
+      "render_scale": 0.98,
+      "start_frame": 0,
+      "trim_frames": 10,
+      "fps_scale": 1.15
+    },
+    "melee.arc.heavy": {
+      "asset_id": "fx_arc_heavy_player",
+      "render_scale": 1.02,
+      "start_frame": 0,
+      "trim_frames": 10,
+      "fps_scale": 1.10
+    },
+    "melee.arc.spin": {
+      "asset_id": "fx_arc_spin_player",
+      "render_scale": 0.96,
+      "start_frame": 0,
+      "trim_frames": 10,
+      "fps_scale": 1.15
+    },
+    "melee.arc.upper": {
+      "asset_id": "fx_arc_upper_player",
+      "render_scale": 0.98,
+      "start_frame": 0,
+      "trim_frames": 10,
+      "fps_scale": 1.15
+    },
+    "melee.arc.upper.heavy": {
+      "asset_id": "fx_arc_heavy_player",
+      "render_scale": 1.08,
+      "start_frame": 0,
+      "trim_frames": 10,
+      "fps_scale": 1.10
+    },
+    "melee.arc.air_down": {
+      "asset_id": "fx_arc_heavy_player",
+      "render_scale": 0.95,
+      "start_frame": 0,
+      "trim_frames": 10,
+      "fps_scale": 1.15
+    },
+    "melee.arc.finish": {
+      "asset_id": "fx_arc_heavy_player",
+      "render_scale": 1.08,
+      "start_frame": 0,
+      "trim_frames": 10,
+      "fps_scale": 1.10
+    },
+    "impact.finisher.player": {
+      "asset_id": "fx_impact_heavy_player",
+      "render_scale": 0.84,
+      "start_frame": 0,
+      "trim_frames": 9,
+      "fps_scale": 1.10
+    },
+    "trail.air.player": {
+      "asset_id": "fx_dash_streak_player",
+      "render_scale": 0.76,
+      "start_frame": 0,
+      "trim_frames": 7,
+      "fps_scale": 1.3
+    },
+    "move.ground_ring.small": {
+      "asset_id": "fx_ring_ground_player",
+      "render_scale": 0.48,
+      "start_frame": 0,
+      "trim_frames": 10,
+      "fps_scale": 1.25
+    },
+    "move.ground_ring.medium": {
+      "asset_id": "fx_ring_ground_player",
+      "render_scale": 0.68,
+      "start_frame": 0,
+      "trim_frames": 11,
+      "fps_scale": 1.2
+    },
+    "move.ground_ring.large": {
+      "asset_id": "fx_ring_ground_player",
+      "render_scale": 0.90,
+      "start_frame": 0,
+      "trim_frames": 11,
+      "fps_scale": 1.2
+    },
+    "charge.gather": {
+      "asset_id": "fx_charge_gather_player",
+      "render_scale": 0.88
+    },
+    "charge.release": {
+      "asset_id": "fx_charge_release_player",
+      "render_scale": 0.92,
+      "start_frame": 0,
+      "trim_frames": 11,
+      "fps_scale": 1.15
+    },
+    "dash.afterimage": {
+      "asset_id": "fx_dash_streak_player",
+      "render_scale": 0.85,
+      "start_frame": 0,
+      "trim_frames": 7,
+      "fps_scale": 1.3
+    },
+    "follow.lock": {
+      "asset_id": "fx_lock_reticle_player",
+      "render_scale": 0.85
+    },
+    "perfect.dodge.player": {
+      "asset_id": "fx_perfect_dodge_player",
+      "render_scale": 0.80,
+      "start_frame": 0,
+      "trim_frames": 9,
+      "fps_scale": 1.2
+    },
+    "phase.change": {
+      "asset_id": "fx_phase_burst_enemy",
+      "render_scale": 0.80,
+      "start_frame": 0,
+      "trim_frames": 12,
+      "fps_scale": 1.15
+    },
+    "boss.phase.ring": {
+      "asset_id": "fx_ring_ground_enemy",
+      "render_scale": 0.84,
+      "start_frame": 0,
+      "trim_frames": 11,
+      "fps_scale": 1.15
+    },
+    "boss99.phase": {
+      "asset_id": "fx_boss99_shell_shatter",
+      "render_scale": 1.05,
+      "start_frame": 0,
+      "end_frame": 16,
+      "trim_frames": 17,
+      "fps_scale": 1.05
+    },
+    "boss.death": {
+      "asset_id": "fx_boss_death_enemy",
+      "render_scale": 0.82,
+      "start_frame": 0,
+      "trim_frames": 15,
+      "fps_scale": 1.1
+    },
+    "boss99.death": {
+      "asset_id": "fx_boss_death_enemy",
+      "render_scale": 1.0,
+      "start_frame": 0,
+      "trim_frames": 15,
+      "fps_scale": 1.05
+    },
+    "boss.death.ring": {
+      "asset_id": "fx_ring_ground_enemy",
+      "render_scale": 0.96,
+      "start_frame": 0,
+      "trim_frames": 11,
+      "fps_scale": 1.15
+    },
+    "boss99.a.arc": {
+      "asset_id": "fx_boss99_a_arc",
+      "render_scale": 0.92,
+      "start_frame": 0,
+      "trim_frames": 11,
+      "fps_scale": 1.25
+    },
+    "boss99.a.heavy": {
+      "asset_id": "fx_boss99_a_heavy",
+      "render_scale": 1.02,
+      "start_frame": 0,
+      "trim_frames": 13,
+      "fps_scale": 1.15
+    },
+    "boss99.a.pulse": {
+      "asset_id": "fx_portal_enemy",
+      "render_scale": 1.15,
+      "start_frame": 0,
+      "trim_frames": 15,
+      "fps_scale": 1.15
+    },
+    "boss99.b.claw": {
+      "asset_id": "fx_boss99_b_claw",
+      "render_scale": 0.96,
+      "start_frame": 0,
+      "trim_frames": 11,
+      "fps_scale": 1.25
+    },
+    "boss99.b.slam": {
+      "asset_id": "fx_boss99_b_slam",
+      "render_scale": 1.05,
+      "start_frame": 0,
+      "trim_frames": 15,
+      "fps_scale": 1.15
+    },
+    "boss99.core.charge": {
+      "asset_id": "fx_boss99_core_charge",
+      "render_scale": 0.95,
+      "start_frame": 0,
+      "trim_frames": 16,
+      "fps_scale": 1.05
+    },
+    "boss99.shell.crack": {
+      "asset_id": "fx_boss99_shell_shatter",
+      "render_scale": 0.82,
+      "start_frame": 0,
+      "trim_frames": 17,
+      "fps_scale": 1.25
+    },
+    "hero.knockdown.slam": {
+      "asset_id": "fx_ring_ground_player",
+      "render_scale": 1.05,
+      "start_frame": 0,
+      "trim_frames": 12,
+      "fps_scale": 1.2
+    },
+    "hero.defeat.burst": {
+      "asset_id": "fx_impact_heavy_enemy",
+      "render_scale": 1.08,
+      "start_frame": 0,
+      "trim_frames": 10,
+      "fps_scale": 1.1
+    }
+  },
+  "asset_sheets": {
+    "fx_orb_player": {
+      "texture": "res://assets/art/vfx/fx_orb_player.png",
+      "metadata": "res://assets/art/vfx/fx_orb_player.json",
+      "source_pixelfx_id": "projectiles/plasma-shot",
+      "variant": "player",
+      "z_band": "projectile"
+    },
+    "fx_orb_enemy": {
+      "texture": "res://assets/art/vfx/fx_orb_enemy.png",
+      "metadata": "res://assets/art/vfx/fx_orb_enemy.json",
+      "source_pixelfx_id": "projectiles/laser-bolt",
+      "variant": "enemy",
+      "z_band": "projectile"
+    },
+    "fx_muzzle_player": {
+      "texture": "res://assets/art/vfx/fx_muzzle_player.png",
+      "metadata": "res://assets/art/vfx/fx_muzzle_player.json",
+      "source_pixelfx_id": "projectiles/muzzle-pistol",
+      "variant": "player",
+      "z_band": "muzzle"
+    },
+    "fx_muzzle_enemy": {
+      "texture": "res://assets/art/vfx/fx_muzzle_enemy.png",
+      "metadata": "res://assets/art/vfx/fx_muzzle_enemy.json",
+      "source_pixelfx_id": "projectiles/muzzle-shotgun",
+      "variant": "enemy",
+      "z_band": "muzzle"
+    },
+    "fx_impact_light_player": {
+      "texture": "res://assets/art/vfx/fx_impact_light_player.png",
+      "metadata": "res://assets/art/vfx/fx_impact_light_player.json",
+      "source_pixelfx_id": "impacts/hit-spark",
+      "variant": "player",
+      "z_band": "impact_light"
+    },
+    "fx_impact_light_enemy": {
+      "texture": "res://assets/art/vfx/fx_impact_light_enemy.png",
+      "metadata": "res://assets/art/vfx/fx_impact_light_enemy.json",
+      "source_pixelfx_id": "impacts/bullet-impact",
+      "variant": "enemy",
+      "z_band": "impact_light"
+    },
+    "fx_impact_heavy_player": {
+      "texture": "res://assets/art/vfx/fx_impact_heavy_player.png",
+      "metadata": "res://assets/art/vfx/fx_impact_heavy_player.json",
+      "source_pixelfx_id": "impacts/ground-slam",
+      "variant": "player",
+      "z_band": "impact_heavy"
+    },
+    "fx_impact_heavy_enemy": {
+      "texture": "res://assets/art/vfx/fx_impact_heavy_enemy.png",
+      "metadata": "res://assets/art/vfx/fx_impact_heavy_enemy.json",
+      "source_pixelfx_id": "impacts/crit-hit",
+      "variant": "enemy",
+      "z_band": "impact_heavy"
+    },
+    "fx_explosion_enemy": {
+      "texture": "res://assets/art/vfx/fx_explosion_enemy.png",
+      "metadata": "res://assets/art/vfx/fx_explosion_enemy.json",
+      "source_pixelfx_id": "explosions/small-explosion",
+      "variant": "enemy",
+      "z_band": "explosion"
+    },
+    "fx_ring_ground_player": {
+      "texture": "res://assets/art/vfx/fx_ring_ground_player.png",
+      "metadata": "res://assets/art/vfx/fx_ring_ground_player.json",
+      "source_pixelfx_id": "impacts/heavy-landing",
+      "variant": "player",
+      "z_band": "ground_ring"
+    },
+    "fx_ring_ground_enemy": {
+      "texture": "res://assets/art/vfx/fx_ring_ground_enemy.png",
+      "metadata": "res://assets/art/vfx/fx_ring_ground_enemy.json",
+      "source_pixelfx_id": "explosions/dirt-explosion",
+      "variant": "enemy",
+      "z_band": "ground_ring"
+    },
+    "fx_aura_shield_player": {
+      "texture": "res://assets/art/vfx/fx_aura_shield_player.png",
+      "metadata": "res://assets/art/vfx/fx_aura_shield_player.json",
+      "source_pixelfx_id": "scifi/force-field",
+      "variant": "player",
+      "z_band": "shield_aura"
+    },
+    "fx_aura_shield_enemy": {
+      "texture": "res://assets/art/vfx/fx_aura_shield_enemy.png",
+      "metadata": "res://assets/art/vfx/fx_aura_shield_enemy.json",
+      "source_pixelfx_id": "holy/divine-shield",
+      "variant": "enemy",
+      "z_band": "shield_aura"
+    },
+    "fx_portal_enemy": {
+      "texture": "res://assets/art/vfx/fx_portal_enemy.png",
+      "metadata": "res://assets/art/vfx/fx_portal_enemy.json",
+      "source_pixelfx_id": "spawn/spawn-portal",
+      "variant": "enemy",
+      "z_band": "summon_portal"
+    },
+    "fx_beam_heal": {
+      "texture": "res://assets/art/vfx/fx_beam_heal.png",
+      "metadata": "res://assets/art/vfx/fx_beam_heal.json",
+      "source_pixelfx_id": "arcane/arcane-beam",
+      "variant": "heal",
+      "z_band": "heal_beam"
+    },
+    "fx_arc_light_player": {
+      "texture": "res://assets/art/vfx/fx_arc_light_player.png",
+      "metadata": "res://assets/art/vfx/fx_arc_light_player.json",
+      "source_pixelfx_id": "melee/sword-slash",
+      "variant": "player",
+      "z_band": "move_arc"
+    },
+    "fx_arc_heavy_player": {
+      "texture": "res://assets/art/vfx/fx_arc_heavy_player.png",
+      "metadata": "res://assets/art/vfx/fx_arc_heavy_player.json",
+      "source_pixelfx_id": "melee/heavy-cleave",
+      "variant": "player",
+      "z_band": "move_arc"
+    },
+    "fx_arc_spin_player": {
+      "texture": "res://assets/art/vfx/fx_arc_spin_player.png",
+      "metadata": "res://assets/art/vfx/fx_arc_spin_player.json",
+      "source_pixelfx_id": "melee/spin-slash",
+      "variant": "player",
+      "z_band": "move_arc"
+    },
+    "fx_arc_upper_player": {
+      "texture": "res://assets/art/vfx/fx_arc_upper_player.png",
+      "metadata": "res://assets/art/vfx/fx_arc_upper_player.json",
+      "source_pixelfx_id": "melee/uppercut",
+      "variant": "player",
+      "z_band": "move_arc"
+    },
+    "fx_charge_gather_player": {
+      "texture": "res://assets/art/vfx/fx_charge_gather_player.png",
+      "metadata": "res://assets/art/vfx/fx_charge_gather_player.json",
+      "source_pixelfx_id": "arcane/spell-charge",
+      "variant": "player",
+      "z_band": "move_arc"
+    },
+    "fx_charge_release_player": {
+      "texture": "res://assets/art/vfx/fx_charge_release_player.png",
+      "metadata": "res://assets/art/vfx/fx_charge_release_player.json",
+      "source_pixelfx_id": "explosions/plasma-explosion",
+      "variant": "player",
+      "z_band": "move_arc"
+    },
+    "fx_dash_streak_player": {
+      "texture": "res://assets/art/vfx/fx_dash_streak_player.png",
+      "metadata": "res://assets/art/vfx/fx_dash_streak_player.json",
+      "source_pixelfx_id": "custom/dash-streak",
+      "variant": "player",
+      "z_band": "move_afterimage"
+    },
+    "fx_perfect_dodge_player": {
+      "texture": "res://assets/art/vfx/fx_perfect_dodge_player.png",
+      "metadata": "res://assets/art/vfx/fx_perfect_dodge_player.json",
+      "source_pixelfx_id": "custom/perfect-dodge",
+      "variant": "player",
+      "z_band": "perfect_dodge"
+    },
+    "fx_lock_reticle_player": {
+      "texture": "res://assets/art/vfx/fx_lock_reticle_player.png",
+      "metadata": "res://assets/art/vfx/fx_lock_reticle_player.json",
+      "source_pixelfx_id": "custom/lock-reticle",
+      "variant": "player",
+      "z_band": "follow_lock"
+    },
+    "fx_phase_burst_enemy": {
+      "texture": "res://assets/art/vfx/fx_phase_burst_enemy.png",
+      "metadata": "res://assets/art/vfx/fx_phase_burst_enemy.json",
+      "source_pixelfx_id": "explosions/plasma-explosion",
+      "variant": "enemy",
+      "z_band": "boss_phase"
+    },
+    "fx_boss_death_enemy": {
+      "texture": "res://assets/art/vfx/fx_boss_death_enemy.png",
+      "metadata": "res://assets/art/vfx/fx_boss_death_enemy.json",
+      "source_pixelfx_id": "explosions/big-explosion",
+      "variant": "enemy",
+      "z_band": "boss_death"
+    },
+    "fx_boss99_a_arc": {
+      "texture": "res://assets/art/vfx/fx_boss99_a_arc.png",
+      "metadata": "res://assets/art/vfx/fx_boss99_a_arc.json",
+      "source_pixelfx_id": "custom/boss99-a-arc",
+      "variant": "enemy",
+      "z_band": "fx_front"
+    },
+    "fx_boss99_a_heavy": {
+      "texture": "res://assets/art/vfx/fx_boss99_a_heavy.png",
+      "metadata": "res://assets/art/vfx/fx_boss99_a_heavy.json",
+      "source_pixelfx_id": "custom/boss99-a-heavy",
+      "variant": "enemy",
+      "z_band": "fx_front"
+    },
+    "fx_boss99_b_claw": {
+      "texture": "res://assets/art/vfx/fx_boss99_b_claw.png",
+      "metadata": "res://assets/art/vfx/fx_boss99_b_claw.json",
+      "source_pixelfx_id": "custom/boss99-b-claw",
+      "variant": "enemy",
+      "z_band": "fx_front"
+    },
+    "fx_boss99_b_slam": {
+      "texture": "res://assets/art/vfx/fx_boss99_b_slam.png",
+      "metadata": "res://assets/art/vfx/fx_boss99_b_slam.json",
+      "source_pixelfx_id": "custom/boss99-b-slam",
+      "variant": "enemy",
+      "z_band": "fx_front"
+    },
+    "fx_boss99_b_orb": {
+      "texture": "res://assets/art/vfx/fx_boss99_b_orb.png",
+      "metadata": "res://assets/art/vfx/fx_boss99_b_orb.json",
+      "source_pixelfx_id": "custom/boss99-b-orb",
+      "variant": "enemy",
+      "z_band": "fx_front"
+    },
+    "fx_boss99_core_charge": {
+      "texture": "res://assets/art/vfx/fx_boss99_core_charge.png",
+      "metadata": "res://assets/art/vfx/fx_boss99_core_charge.json",
+      "source_pixelfx_id": "custom/boss99-core-charge",
+      "variant": "enemy",
+      "z_band": "fx_front"
+    },
+    "fx_boss99_shell_shatter": {
+      "texture": "res://assets/art/vfx/fx_boss99_shell_shatter.png",
+      "metadata": "res://assets/art/vfx/fx_boss99_shell_shatter.json",
+      "source_pixelfx_id": "custom/boss99-shell-shatter",
+      "variant": "enemy",
+      "z_band": "fx_front"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+Keep <Picture 1> EXACTLY the same: the same girl, the same face and expression, the same mint cat-ear beanie with the pink bow patch and pink curly ribbon, the same green eyes and mint heart hair clip on the viewer-right bangs, the same black headset with the microphone boom coming from the viewer-right cheek toward her mouth, the same pink ribbon bow at the chest, the same flat pink heart patch on the viewer-right sleeve, the same tan kangaroo pocket, the same black sailor collar with teal double trim, the same black pleated skirt with its teal hem line, the same plain black thigh-high sock on the viewer-left leg, the same bare viewer-right leg, the same black combat boots with mint laces, the same pose, framing, background, style and lighting.
+
+Change ONLY the two hands:
+
+Each hand has EXACTLY FIVE FINGERS — one thumb and four fingers. Fix both hands so that:
+- Every hand shows a clean, readable set of five separate digits: a thumb and four fingers, each with one visible nail, each with a clear black outline, clearly separated from one another so the finger count is unambiguous.
+- On the hand hanging on the VIEWER-RIGHT side of the picture, delete the small isolated pale-pink finger-shaped blob that floats in the middle of the palm area below the knuckles; that blob must be removed completely. Fill that spot with clean plain skin and the natural outline of the fingers, so the hand reads as a normal five-fingered hand with no extra digit and no floating fragment.
+- On the hand hanging on the VIEWER-LEFT side of the picture, separate the fingers a little more so all five digits read distinctly, with no finger merged into another and no extra digit.
+- Both hands stay EMPTY: nothing held in either palm, no gun, no firearm, no holster, no strap, no prop, no accessory.
+- Both arms keep hanging straight down at her sides in the same relaxed position; the wrists, sleeves and everything above the wrists stay unchanged.
+
+Avoid: six fingers, extra finger, floating pink fragment in the palm, merged fingers, missing fingers, deformed hands, extra fingers, anything held in the hands, gun, weapon, changed pose, changed face, changed costume, changed background, text, watermark.

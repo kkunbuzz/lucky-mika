@@ -1,0 +1,22 @@
+{
+  "name": "幸运米卡 · Lucky Mika",
+  "short_name": "幸运米卡",
+  "description": "2079 冒险手帐风 2D 横版清版动作 Roguelike（Web 移动版）",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#F8F4E8",
+  "theme_color": "#2C3545",
+  "icons": [
+    {
+      "src": "./index.icon.png",
+      "sizes": "144x144",
+      "type": "image/png"
+    },
+    {
+      "src": "./index.apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

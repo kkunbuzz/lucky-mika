@@ -1,0 +1,25 @@
+{
+  "elementId": "1795966214692-odj2i276k3",
+  "elementName": "视差场景",
+  "sourceJobId": null,
+  "layers": [
+    {
+      "layerKey": "background",
+      "fileName": "background.png",
+      "url": "https://media.meowa.ai/public/workflows/hd_side_scrolling_map_gen/prefabs/lilliput_garden/v1/background.png",
+      "prompt": "Clay-style distant rolling hills, soft silhouettes of small mounds, layered sunset clouds, and a warm glowing horizon."
+    },
+    {
+      "layerKey": "midground",
+      "fileName": "midground.png",
+      "url": "https://media.meowa.ai/public/workflows/hd_side_scrolling_map_gen/prefabs/lilliput_garden/v1/midground.png",
+      "prompt": "小人国花园场景，巨大的花朵作为背景遮挡，穿梭其中的巨型瓢虫与金龟子，零星分布的小精灵栖息地，以及错落的巨型叶片。画面下方应保持普通地表，不要堆太多装饰。"
+    },
+    {
+      "layerKey": "foreground",
+      "fileName": "foreground.png",
+      "url": "https://media.meowa.ai/public/workflows/hd_side_scrolling_map_gen/prefabs/lilliput_garden/v1/foreground.png",
+      "prompt": "棕色木板拼接路面，表面有木纹纹理，点缀着几片绿色小叶子和零星的微型野花。"
+    }
+  ]
+}

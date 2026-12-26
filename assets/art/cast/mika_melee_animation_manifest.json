@@ -1,0 +1,400 @@
+{
+  "palette": "assets/art/palette/palette.soft.lock.json",
+  "cell": 256,
+  "foot_y": 250,
+  "base_sheet": {
+    "path": "res://assets/art/cast/mika_sheet_256.png",
+    "frames": 45,
+    "layout": {
+      "idle": {
+        "start": 0,
+        "frames": 7
+      },
+      "walk": {
+        "start": 7,
+        "frames": 8
+      },
+      "attack": {
+        "start": 15,
+        "frames": 8
+      },
+      "hurt": {
+        "start": 23,
+        "frames": 6
+      },
+      "down": {
+        "start": 29,
+        "frames": 7
+      },
+      "cast": {
+        "start": 36,
+        "frames": 9
+      }
+    }
+  },
+  "actions": {
+    "mika_idle_se": {
+      "source": "sheet",
+      "row": 4,
+      "frames": 7,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_idle_se.png"
+    },
+    "mika_walk_se": {
+      "source": "sheet",
+      "row": 35,
+      "frames": 8,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_walk_se.png"
+    },
+    "mika_walk_sw": {
+      "source": "sheet",
+      "row": 36,
+      "frames": 8,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_walk_sw.png"
+    },
+    "mika_attack_1_se": {
+      "source": "sheet",
+      "row": 20,
+      "frames": 8,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_attack_1_se.png"
+    },
+    "mika_attack_1_sw": {
+      "source": "sheet",
+      "row": 21,
+      "frames": 8,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_attack_1_sw.png"
+    },
+    "mika_attack_2_se": {
+      "source": "sheet",
+      "row": 20,
+      "frames": 8,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_attack_2_se.png"
+    },
+    "mika_attack_2_sw": {
+      "source": "sheet",
+      "row": 21,
+      "frames": 8,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_attack_2_sw.png"
+    },
+    "mika_attack_3_se": {
+      "source": "sheet",
+      "row": 13,
+      "frames": 8,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_attack_3_se.png"
+    },
+    "mika_attack_3_sw": {
+      "source": "sheet",
+      "row": 14,
+      "frames": 8,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_attack_3_sw.png"
+    },
+    "mika_swoop_kick_se": {
+      "source": "sheet",
+      "row": 11,
+      "frames": 8,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_swoop_kick_se.png"
+    },
+    "mika_swoop_kick_sw": {
+      "source": "sheet",
+      "row": 12,
+      "frames": 8,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_swoop_kick_sw.png"
+    },
+    "mika_cross_punch_b_e": {
+      "source": "sheet",
+      "row": 37,
+      "frames": 6,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_cross_punch_b_e.png"
+    },
+    "mika_cross_punch_b_w": {
+      "source": "sheet",
+      "row": 38,
+      "frames": 6,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_cross_punch_b_w.png"
+    },
+    "mika_high_kick_e": {
+      "source": "sheet",
+      "row": 25,
+      "frames": 7,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_high_kick_e.png"
+    },
+    "mika_high_kick_w": {
+      "source": "sheet",
+      "row": 26,
+      "frames": 7,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_high_kick_w.png"
+    },
+    "mika_roundhouse_kick_e": {
+      "source": "sheet",
+      "row": 22,
+      "frames": 7,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_roundhouse_kick_e.png"
+    },
+    "mika_roundhouse_kick_w": {
+      "source": "sheet",
+      "row": 23,
+      "frames": 7,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_roundhouse_kick_w.png"
+    },
+    "mika_surprise_uppercut_e": {
+      "source": "sheet",
+      "row": 8,
+      "frames": 7,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_surprise_uppercut_e.png"
+    },
+    "mika_surprise_uppercut_w": {
+      "source": "sheet",
+      "row": 10,
+      "frames": 7,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_surprise_uppercut_w.png"
+    },
+    "mika_aerial_se": {
+      "source": "sheet",
+      "row": 39,
+      "frames": 25,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_aerial_se.png"
+    },
+    "mika_aerial_sw": {
+      "source": "sheet",
+      "row": 40,
+      "frames": 25,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_aerial_sw.png"
+    },
+    "mika_dash_slash_se": {
+      "source": "sheet",
+      "row": 30,
+      "frames": 24,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_dash_slash_se.png"
+    },
+    "mika_jump_se": {
+      "source": "sheet",
+      "row": 33,
+      "frames": 9,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_jump_se.png"
+    },
+    "mika_jump_sw": {
+      "source": "sheet",
+      "row": 34,
+      "frames": 9,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_jump_sw.png"
+    },
+    "mika_roll_se": {
+      "source": "sheet",
+      "row": 17,
+      "frames": 6,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_roll_se.png"
+    },
+    "mika_roll_sw": {
+      "source": "sheet",
+      "row": 18,
+      "frames": 6,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_roll_sw.png"
+    },
+    "mika_hurt_se": {
+      "source": "sheet",
+      "row": 24,
+      "frames": 6,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_hurt_se.png"
+    },
+    "mika_getup_se": {
+      "source": "sheet",
+      "row": 29,
+      "frames": 5,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_getup_se.png"
+    },
+    "mika_hurt_sw": {
+      "source": "<local-source>",
+      "source_sha256": "afc02f6c68b898d2bd96cfd0efb0541baa9772feb9178b39fe296c76294a96ef",
+      "frames": 6,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_hurt_sw.png"
+    },
+    "mika_getup_sw": {
+      "source": "<local-source>",
+      "source_sha256": "de043466e7d70a60ff69ffb15dbeda54c22045c07a0fab3f7686029e32731154",
+      "frames": 5,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_getup_sw.png"
+    },
+    "mika_knockdown": {
+      "source": "res://assets/art/cast/mika_sheet_256.png#down",
+      "source_sha256": "781fdcbdee08dedca83c419d03baf99000b05bde0925c4760412080e08ce0695",
+      "frames": 17,
+      "cell": 256,
+      "path": "res://assets/art/cast/mika_knockdown.png",
+      "source_frames": 7,
+      "source_indices": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        33,
+        34,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        34,
+        34
+      ],
+      "foot_y": 250,
+      "note": "由 mika_sheet_256 down 槽（29..35）SW 镜像编排 17 帧倒地序列（快摔→触地小弹跳→躺平停顿→撑地微动衔接起身，修复原 roll_kn 重击错配）"
+    },
+    "mika_fireball_se": {
+      "source": "<local-source>",
+      "source_sha256": "43e55ba4c876dcdcea118acd0cd24bf99cf8154e7d5cd4849b0c997621c3b312",
+      "source_frames": 6,
+      "source_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frames": 6,
+      "cell": 256,
+      "foot_y": 250,
+      "anchor_mode": "first",
+      "anchor_shift": 48,
+      "note": "K 火球 SE，保留烘入特效",
+      "path": "res://assets/art/cast/mika_fireball_se.png"
+    },
+    "mika_fireball_sw": {
+      "source": "<local-source>",
+      "source_sha256": "71ee409bd548134423ee14c2131a2a8c12ba53db23be65cdbe1406d8ec1b6eba",
+      "source_frames": 7,
+      "source_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "frames": 7,
+      "cell": 256,
+      "foot_y": 250,
+      "anchor_mode": "last",
+      "anchor_shift": 47,
+      "note": "K 火球 SW，保留烘入特效",
+      "path": "res://assets/art/cast/mika_fireball_sw.png"
+    },
+    "mika_heavy_se": {
+      "source": "<local-source>",
+      "source_sha256": "e36abeebeb7f2bf7ad2a4c8af4095dfaa752c544d3e4fc307a9017c5c2888a52",
+      "source_frames": 17,
+      "source_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "frames": 17,
+      "cell": 256,
+      "foot_y": 250,
+      "anchor_mode": "first",
+      "anchor_shift": 47,
+      "note": "重击 SE，保留烘入薄荷爆发",
+      "path": "res://assets/art/cast/mika_heavy_se.png"
+    },
+    "mika_heavy_sw": {
+      "source": "<local-source>",
+      "source_sha256": "9e245d520a8930b9c2f2cd6edfd9110390baec885582dbacbe678d077312c5d2",
+      "source_frames": 17,
+      "source_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "frames": 17,
+      "cell": 256,
+      "foot_y": 250,
+      "anchor_mode": "first",
+      "anchor_shift": 47,
+      "note": "重击 SW，保留烘入薄荷爆发",
+      "path": "res://assets/art/cast/mika_heavy_sw.png"
+    },
+    "mika_idle_sw": {
+      "source": "<local-source>",
+      "source_sha256": "1cb302f521b5e79f25976e338182b0d2f45541aec993acacc8584644db8e2099",
+      "source_frames": 7,
+      "source_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "frames": 7,
+      "cell": 256,
+      "foot_y": 250,
+      "anchor_mode": "first",
+      "anchor_shift": 47,
+      "note": "SW 待机，原始 7 帧",
+      "path": "res://assets/art/cast/mika_idle_sw.png"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "elementId": "1795966609694-cm1zf8g347",
+  "elementName": "视差场景",
+  "sourceJobId": null,
+  "layers": [
+    {
+      "layerKey": "background",
+      "fileName": "background.png",
+      "url": "https://media.meowa.ai/public/workflows/hd_side_scrolling_map_gen/prefabs/steampunk_gear_factory/v1/background.png",
+      "prompt": "Distant industrial skyline, rows of low-profile factory buildings, slender smokestack silhouettes, scattered ventilation towers, and a hazy copper-toned sky."
+    },
+    {
+      "layerKey": "midground",
+      "fileName": "midground.png",
+      "url": "https://media.meowa.ai/public/workflows/hd_side_scrolling_map_gen/prefabs/steampunk_gear_factory/v1/midground.png",
+      "prompt": "蒸汽朋克风格的工厂场景，错落排布的黄铜齿轮，纵横交错的压力管道，喷射蒸汽的阀门，以及多层机械平台。画面下方应保持普通地表，不要堆太多装饰。"
+    },
+    {
+      "layerKey": "foreground",
+      "fileName": "foreground.png",
+      "url": "https://media.meowa.ai/public/workflows/hd_side_scrolling_map_gen/prefabs/steampunk_gear_factory/v1/foreground.png",
+      "prompt": "深灰色铆钉金属路面，表面散落着铜管碎片、齿轮残件和油渍。"
+    }
+  ]
+}

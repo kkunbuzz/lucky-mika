@@ -1,0 +1,19 @@
+{
+  "texture": "fx_lock_reticle_player.png",
+  "cell_w": 80,
+  "cell_h": 80,
+  "frames": 12,
+  "fps": 30,
+  "loop": true,
+  "anchor": {
+    "x": 40.0,
+    "y": 40.0
+  },
+  "columns": 6,
+  "z_band": "follow_lock",
+  "variant": "player",
+  "alpha_binary": true,
+  "palette_locked": "assets/art/palette/palette.soft.lock.json",
+  "source": "project:tools/build_brawler_vfx.py (Route-A soft-vector brawler VFX)",
+  "source_license": "project"
+}

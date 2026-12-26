@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="LuckyMoveData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/move_data.gd" id="1_move"]
+
+[resource]
+script = ExtResource("1_move")
+id = "mika_cross_punch_b"
+anim = "attack"
+startup = 0.08
+active = 0.10
+recovery = 0.22
+damage_scale = 1.45
+knockback = 120.0
+hitstop_tier = 2
+luck_bonus = 0.0
+reach = 144.0
+launch = 0.0
+slam = 0.0
+aerial = false
+hits = 1
+advance = 0.0
+hop = 0.0
+pose_direction = "E"

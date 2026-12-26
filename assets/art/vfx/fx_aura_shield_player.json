@@ -1,0 +1,19 @@
+{
+  "texture": "fx_aura_shield_player.png",
+  "cell_w": 176,
+  "cell_h": 112,
+  "frames": 60,
+  "fps": 30,
+  "loop": true,
+  "anchor": {
+    "x": 88.0,
+    "y": 84.0
+  },
+  "columns": 10,
+  "z_band": "shield_aura",
+  "variant": "player",
+  "alpha_binary": true,
+  "palette_locked": "assets/art/palette/palette.soft.lock.json",
+  "source": "project:tools/build_brawler_vfx.py (Route-A soft-vector brawler VFX)",
+  "source_license": "project"
+}

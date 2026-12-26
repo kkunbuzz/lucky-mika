@@ -1,0 +1,178 @@
+{
+  "name": "lucky-mika-soft",
+  "version": 3,
+  "outline": "#0D0C0E",
+  "note": "柔和矢量平涂像素色板 —— 唯一裁决色表。34 色 = 原 32 色米卡 001 定稿像素色板（pixel_160px_40c_alpha.png，160 基准）+ 新增 2 色力量金（gold #F6C85A、gold_dk #B07A1E，用于重击/暴击 VFX）。所有角色/敌人/武器/子弹/VFX 最终映射到这里。描边用暖黑 #0D0C0E，禁止纯黑。",
+  "colors": [
+    {
+      "name": "ink",
+      "hex": "#0D0C0E",
+      "use": "最深描边"
+    },
+    {
+      "name": "ink_soft",
+      "hex": "#1B1B1E",
+      "use": "软描边 / 眼线"
+    },
+    {
+      "name": "dark",
+      "hex": "#2E2C32",
+      "use": "黑物件（靴子 / 枪）"
+    },
+    {
+      "name": "dark_2",
+      "hex": "#3F3E40",
+      "use": "次级暗部"
+    },
+    {
+      "name": "maroon_d",
+      "hex": "#300C10",
+      "use": "最深红棕（发根阴影）"
+    },
+    {
+      "name": "maroon",
+      "hex": "#723D4C",
+      "use": "红棕中间调"
+    },
+    {
+      "name": "maroon_l",
+      "hex": "#98334C",
+      "use": "红棕亮部"
+    },
+    {
+      "name": "grey",
+      "hex": "#CCCBC8",
+      "use": "灰袜 / 中性灰"
+    },
+    {
+      "name": "white",
+      "hex": "#FFF9EA",
+      "use": "纯白高光"
+    },
+    {
+      "name": "cream",
+      "hex": "#FCEAE1",
+      "use": "奶油外套主色"
+    },
+    {
+      "name": "skin_dk",
+      "hex": "#D87692",
+      "use": "肤色暗（带粉的阴影）"
+    },
+    {
+      "name": "skin",
+      "hex": "#ECCBAF",
+      "use": "肤色中间调"
+    },
+    {
+      "name": "skin_lt",
+      "hex": "#FCD1CA",
+      "use": "肤色亮"
+    },
+    {
+      "name": "skin_warm",
+      "hex": "#F2A58E",
+      "use": "暖肤色（耳尖 / 手）"
+    },
+    {
+      "name": "pink_dk",
+      "hex": "#AD5A70",
+      "use": "粉发暗部"
+    },
+    {
+      "name": "pink",
+      "hex": "#C68293",
+      "use": "粉发中间调"
+    },
+    {
+      "name": "pink_lt",
+      "hex": "#F691AE",
+      "use": "粉发亮"
+    },
+    {
+      "name": "pink_soft",
+      "hex": "#F2AEBE",
+      "use": "粉发高光过渡（001 定稿像素实测色）"
+    },
+    {
+      "name": "pink_hi",
+      "hex": "#FFA5BE",
+      "use": "粉色高光"
+    },
+    {
+      "name": "pink_acc",
+      "hex": "#FA7DA2",
+      "use": "粉色配饰（发夹）"
+    },
+    {
+      "name": "pink_hot",
+      "hex": "#FB4F83",
+      "use": "粉蝴蝶结 / 强调"
+    },
+    {
+      "name": "red",
+      "hex": "#CD3C63",
+      "use": "红耳坠 / 深粉强调"
+    },
+    {
+      "name": "teal_dk",
+      "hex": "#294B48",
+      "use": "青绿暗（帽暗 / 发梢暗）"
+    },
+    {
+      "name": "teal_d",
+      "hex": "#36A592",
+      "use": "青绿中暗"
+    },
+    {
+      "name": "teal",
+      "hex": "#51A79F",
+      "use": "青绿中间调"
+    },
+    {
+      "name": "teal_lt",
+      "hex": "#6AE1CC",
+      "use": "青绿亮"
+    },
+    {
+      "name": "teal_pale",
+      "hex": "#9DD8C9",
+      "use": "青绿高光 / 薄荷"
+    },
+    {
+      "name": "mint",
+      "hex": "#50C4B0",
+      "use": "薄荷绿（发梢 / 帽高光）"
+    },
+    {
+      "name": "grn_dk",
+      "hex": "#127B2E",
+      "use": "绿暗（眼睛）"
+    },
+    {
+      "name": "grn",
+      "hex": "#8AAB55",
+      "use": "绿中间调"
+    },
+    {
+      "name": "grn_lt",
+      "hex": "#80EB2E",
+      "use": "绿亮（眼睛）"
+    },
+    {
+      "name": "lime",
+      "hex": "#DCFA63",
+      "use": "亮黄绿（眼睛高光）"
+    },
+    {
+      "name": "gold",
+      "hex": "#F6C85A",
+      "use": "重击 / 暴击力量金"
+    },
+    {
+      "name": "gold_dk",
+      "hex": "#B07A1E",
+      "use": "金色暗部 / 描边过渡"
+    }
+  ]
+}

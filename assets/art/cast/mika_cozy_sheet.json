@@ -1,0 +1,18 @@
+{
+  "name": "mika_cozy",
+  "sheet": "assets\\art\\cast\\mika_cozy_sheet.png",
+  "cell": 96,
+  "frames": 8,
+  "target_h": 72,
+  "source_frames": [
+    ".tmp\\topdown\\f0_idle.png",
+    ".tmp\\topdown\\f1_idle.png",
+    ".tmp\\topdown\\f2_walk.png",
+    ".tmp\\topdown\\f3_walk.png",
+    ".tmp\\topdown\\f4_attack.png",
+    ".tmp\\topdown\\f5_attack.png",
+    ".tmp\\topdown\\f6_hurt.png",
+    ".tmp\\topdown\\f7_down.png"
+  ],
+  "palette": "assets\\art\\palette\\palette.cozy.lock.json"
+}

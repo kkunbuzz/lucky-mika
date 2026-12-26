@@ -1,0 +1,23 @@
+{
+  "texture": "fx_dash_streak_player.png",
+  "cell_w": 144,
+  "cell_h": 72,
+  "frames": 12,
+  "fps": 30,
+  "loop": false,
+  "anchor": {
+    "x": 116.0,
+    "y": 36.0
+  },
+  "columns": 6,
+  "z_band": "move_afterimage",
+  "variant": "player",
+  "alpha_binary": true,
+  "palette_locked": "assets/art/palette/palette.soft.lock.json",
+  "source": "project:tools/build_brawler_vfx.py (Route-A soft-vector brawler VFX)",
+  "source_license": "project",
+  "content_frames": [
+    0,
+    7
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "elementId": "1795967058185-1x6r2ztub4n",
+  "elementName": "视差场景",
+  "sourceJobId": null,
+  "layers": [
+    {
+      "layerKey": "background",
+      "fileName": "background.png",
+      "url": "https://media.meowa.ai/public/workflows/hd_side_scrolling_map_gen/prefabs/mushroom_garden/v1/background.png",
+      "prompt": "Soft rolling clay-textured hills, distant stylized plant silhouettes, gentle rounded cloud formations, and a warm sunset sky."
+    },
+    {
+      "layerKey": "midground",
+      "fileName": "midground.png",
+      "url": "https://media.meowa.ai/public/workflows/hd_side_scrolling_map_gen/prefabs/mushroom_garden/v1/midground.png",
+      "prompt": "童话蘑菇花园场景，错落分布的巨大彩色蘑菇，随风摇曳的巨型蒲公英，精致的小木屋，缠绕的弯曲藤蔓，以及穿梭其中的点点萤火虫。画面下方应保持普通地表，不要堆太多装饰。"
+    },
+    {
+      "layerKey": "foreground",
+      "fileName": "foreground.png",
+      "url": "https://media.meowa.ai/public/workflows/hd_side_scrolling_map_gen/prefabs/mushroom_garden/v1/foreground.png",
+      "prompt": "棕褐色泥土路面，嵌入扁平的圆形石块，表面覆盖着柔软的绿色苔藓，点缀着几株低矮的小草。"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "texture": "fx_boss99_shell_shatter.png",
+  "cell_w": 288,
+  "cell_h": 240,
+  "frames": 18,
+  "fps": 30,
+  "loop": false,
+  "anchor": {
+    "x": 144.0,
+    "y": 168.0
+  },
+  "columns": 6,
+  "z_band": "fx_front",
+  "variant": "enemy",
+  "alpha_binary": true,
+  "palette_locked": "assets/art/palette/palette.soft.lock.json",
+  "source": "project:tools/build_brawler_vfx.py (Route-A soft-vector brawler VFX)",
+  "source_license": "project",
+  "content_frames": [
+    0,
+    16
+  ]
+}

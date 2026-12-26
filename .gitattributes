@@ -1,0 +1,25 @@
+* text=auto
+
+# Godot 文本资源统一用 LF，避免 Mac / Windows 产生无意义差异。
+*.gd text eol=lf
+*.tscn text eol=lf
+*.tres text eol=lf
+*.godot text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.cfg text eol=lf
+*.sh text eol=lf
+
+# Windows 脚本保留 CRLF。
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# 大体积音频与源参考图走 Git LFS，避免仓库历史快速膨胀。
+assets/audio/**/*.wav filter=lfs diff=lfs merge=lfs -text
+assets/audio/**/*.ogg filter=lfs diff=lfs merge=lfs -text
+assets/audio/**/*.mp3 filter=lfs diff=lfs merge=lfs -text
+assets/art/character/*.png filter=lfs diff=lfs merge=lfs -text
+assets/art/mika/*.png filter=lfs diff=lfs merge=lfs -text
+assets/art/_reference/*.png filter=lfs diff=lfs merge=lfs -text
+assets/art/comics/**/*.png filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,91 @@
+{
+  "status": "approved",
+  "approved_by_user": "2026-12-04",
+  "style_source": "Mika final south rotation (PixelLab character 05fbc37c-6e82-48a2-bb72-8ddbd4d80503)",
+  "pipeline": "32-color soft lock via tools/msoft.py; props alpha-binarized and palette-mapped",
+  "assets": {
+    "home_room_shell.png": {
+      "source": "PixelLab room v2 candidate A",
+      "raw": "assets/art/raw/pixellab/home_20261204/home_room_shell_v2_a_pixellab.png",
+      "size": [
+        1376,
+        768
+      ]
+    },
+    "home_prop_sofa.png": {
+      "source": "PixelLab approved sofa",
+      "raw": "assets/art/raw/pixellab/home_20261204/home_prop_sofa_pixellab.png"
+    },
+    "home_prop_training_dummy.png": {
+      "source": "PixelLab approved training dummy",
+      "raw": "assets/art/raw/pixellab/home_20261204/home_prop_training_dummy_pixellab.png"
+    },
+    "home_prop_journal_desk.png": {
+      "source": "PixelLab approved journal desk",
+      "raw": "assets/art/raw/pixellab/home_20261204/home_prop_journal_desk_pixellab.png"
+    },
+    "home_prop_pet_boxes.png": {
+      "source": "PixelLab approved pet boxes",
+      "raw": "assets/art/raw/pixellab/home_20261204/home_prop_pet_boxes_pixellab.png"
+    },
+    "home_prop_pet_nest.png": {
+      "source": "PixelLab candidate A (rose round bed)",
+      "raw": "assets/art/raw/pixellab/home_20261204/home_prop_pet_nest_a_pixellab.png",
+      "soft": "assets/art/raw/pixellab/home_20261204/home_prop_pet_nest_a_soft.png",
+      "approved_by_user": "2026-12-05",
+      "size": [
+        100,
+        71
+      ],
+      "palette_colors": 11
+    },
+    "home_cat_idle.png": {
+      "source": "review/mika_home_cat_2026-12-05/processed/home_cat_idle_soft.png",
+      "frames": 8,
+      "frame_size": [
+        256,
+        256
+      ],
+      "strip_size": [
+        2048,
+        256
+      ],
+      "loop": true,
+      "display_height_px": 56,
+      "approved_by_user": "2026-12-05"
+    },
+    "home_cat_groom.png": {
+      "source": "review/mika_home_cat_2026-12-05/processed/home_cat_groom_soft.png",
+      "frames": 12,
+      "frame_size": [
+        256,
+        256
+      ],
+      "strip_size": [
+        3072,
+        256
+      ],
+      "loop": false,
+      "display_height_px": 56,
+      "approved_by_user": "2026-12-05"
+    },
+    "home_cat_sleep.png": {
+      "source": "review/mika_home_cat_2026-12-05/processed/home_cat_sleep_soft.png",
+      "frames": 7,
+      "frame_size": [
+        256,
+        256
+      ],
+      "strip_size": [
+        1792,
+        256
+      ],
+      "loop": true,
+      "display_height_px": 56,
+      "approved_by_user": "2026-12-05"
+    }
+  },
+  "cat_status": "approved",
+  "cat_approved_by_user": "2026-12-05",
+  "cat_style_source": "review/mika_home_cat_2026-12-05 (256px base, 32-color soft lock)"
+}
